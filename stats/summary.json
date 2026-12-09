@@ -1,25 +1,25 @@
 {
-  "totalEntries": 36682,
+  "totalEntries": 36694,
   "dateRange": {
     "start": "2025-04-01",
     "end": "2026-12-08"
   },
   "totalDays": 489,
-  "totalSessions": 23277,
-  "dailyAverage": 75.01,
-  "botAnswerRate": 97.97,
+  "totalSessions": 23284,
+  "dailyAverage": 75.04,
+  "botAnswerRate": 97.98,
   "languageDistribution": {
-    "en": 35100,
-    "hi": 1039,
+    "en": 35111,
+    "hi": 1040,
     "hi-en": 543
   },
   "categoryDistribution": {
-    "general": 13581,
+    "general": 13590,
     "admissions": 4031,
-    "appointment": 3512,
-    "courses": 2887,
+    "appointment": 3513,
+    "courses": 2888,
     "opd": 2728,
-    "departments": 2562,
+    "departments": 2563,
     "exams": 2290,
     "career": 1939,
     "contact": 1062,
@@ -30,7 +30,7 @@
     "research": 22
   },
   "questionTypeDistribution": {
-    "factual": 27102,
+    "factual": 27114,
     "procedural": 3592,
     "temporal": 2737,
     "yes_no": 2337,
@@ -38,20 +38,20 @@
     "navigational": 387
   },
   "responseTypeDistribution": {
-    "direct_answer": 15221,
-    "referral": 12456,
-    "safety_redirect": 6330,
+    "direct_answer": 15226,
+    "referral": 12461,
+    "safety_redirect": 6332,
     "unable_to_answer": 2675
   },
   "queryComplexityDistribution": {
-    "moderate": 20395,
-    "simple": 12324,
+    "moderate": 20402,
+    "simple": 12329,
     "complex": 3963
   },
   "departmentMentions": {
-    "Nursing": 2537,
-    "Cardiology": 624,
-    "Radiology": 609,
+    "Nursing": 2538,
+    "Cardiology": 625,
+    "Radiology": 610,
     "Pharmacology": 547,
     "Surgery": 405,
     "Neurology": 309,
@@ -76,8 +76,8 @@
     "Anatomy": 14
   },
   "hourlyDistributionIST": {
-    "0": 1022,
-    "1": 623,
+    "0": 1023,
+    "1": 626,
     "2": 352,
     "3": 205,
     "4": 234,
@@ -95,14 +95,14 @@
     "16": 2176,
     "17": 1961,
     "18": 2039,
-    "19": 2023,
-    "20": 1834,
+    "19": 2024,
+    "20": 1838,
     "21": 1789,
-    "22": 1811,
-    "23": 1433
+    "22": 1812,
+    "23": 1435
   },
   "dailyDistribution": {
-    "Tuesday": 5575,
+    "Tuesday": 5587,
     "Thursday": 5239,
     "Monday": 5807,
     "Wednesday": 5188,
@@ -111,24 +111,24 @@
     "Friday": 4906
   },
   "aiEnrichment": {
-    "totalEnriched": 36084,
-    "coveragePercent": 98.37,
+    "totalEnriched": 36134,
+    "coveragePercent": 98.47,
     "languageDistribution": {
-      "en": 18943,
-      "hi-Latn": 7488,
-      "hi-Latn-en": 4864,
-      "hi": 3660,
-      "hi-en": 1119,
+      "en": 18966,
+      "hi-Latn": 7506,
+      "hi-Latn-en": 4865,
+      "hi": 3666,
+      "hi-en": 1121,
       "en-hi-Latn": 5,
       "en-hi": 4,
       "off_topic": 1
     },
     "intentDistribution": {
-      "information_seeking": 28712,
-      "scheduling": 4621,
-      "complaint": 990,
+      "information_seeking": 28756,
+      "scheduling": 4625,
+      "complaint": 991,
       "navigation": 961,
-      "off_topic": 406,
+      "off_topic": 407,
       "greeting": 272,
       "feedback": 92,
       "emergency": 13,
@@ -139,14 +139,14 @@
       "job_search": 1
     },
     "medicalRelevanceDistribution": {
-      "high": 15438,
-      "medium": 10884,
-      "low": 8090,
-      "none": 1672
+      "high": 15468,
+      "medium": 10890,
+      "low": 8100,
+      "none": 1676
     },
     "sentimentDistribution": {
-      "neutral": 34035,
-      "frustrated": 1083,
+      "neutral": 34084,
+      "frustrated": 1084,
       "positive": 460,
       "negative": 452,
       "concerned": 26,
@@ -162,18 +162,18 @@
       "information_seeking": 1
     },
     "answerQualityDistribution": {
-      "adequate": 13976,
-      "partial": 9169,
-      "comprehensive": 7547,
-      "deflected": 5376,
+      "adequate": 13991,
+      "partial": 9193,
+      "comprehensive": 7549,
+      "deflected": 5385,
       "incorrect": 16
     },
     "userTypeDistribution": {
-      "patient": 14579,
-      "student": 12832,
-      "unknown": 4757,
-      "visitor": 1826,
-      "staff": 1763,
+      "patient": 14612,
+      "student": 12843,
+      "unknown": 4759,
+      "visitor": 1828,
+      "staff": 1765,
       "faculty": 264,
       "applicant": 34,
       "job_seeker": 12,
@@ -183,5 +183,5 @@
       "prospective_student": 2
     }
   },
-  "lastUpdated": "2026-12-08T14:04:44.492Z"
+  "lastUpdated": "2026-12-09T01:30:44.490Z"
 }
