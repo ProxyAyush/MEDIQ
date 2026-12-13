@@ -1,27 +1,27 @@
 {
-  "totalEntries": 36981,
+  "totalEntries": 36994,
   "dateRange": {
     "start": "2025-04-01",
-    "end": "2026-12-12"
+    "end": "2026-12-13"
   },
-  "totalDays": 493,
-  "totalSessions": 23431,
-  "dailyAverage": 75.01,
+  "totalDays": 494,
+  "totalSessions": 23438,
+  "dailyAverage": 74.89,
   "botAnswerRate": 97.99,
   "languageDistribution": {
-    "en": 35391,
-    "hi": 1046,
+    "en": 35402,
+    "hi": 1048,
     "hi-en": 544
   },
   "categoryDistribution": {
-    "general": 13722,
-    "admissions": 4044,
-    "appointment": 3553,
+    "general": 13728,
+    "admissions": 4046,
+    "appointment": 3554,
     "courses": 2901,
-    "opd": 2744,
+    "opd": 2747,
     "departments": 2595,
     "exams": 2303,
-    "career": 1945,
+    "career": 1946,
     "contact": 1070,
     "fees": 910,
     "faculty": 742,
@@ -30,23 +30,23 @@
     "research": 22
   },
   "questionTypeDistribution": {
-    "factual": 27326,
-    "procedural": 3631,
+    "factual": 27336,
+    "procedural": 3633,
     "temporal": 2755,
-    "yes_no": 2347,
+    "yes_no": 2348,
     "entity": 532,
     "navigational": 390
   },
   "responseTypeDistribution": {
-    "direct_answer": 15347,
-    "referral": 12565,
+    "direct_answer": 15354,
+    "referral": 12571,
     "safety_redirect": 6392,
     "unable_to_answer": 2677
   },
   "queryComplexityDistribution": {
-    "moderate": 20556,
-    "simple": 12429,
-    "complex": 3996
+    "moderate": 20565,
+    "simple": 12432,
+    "complex": 3997
   },
   "departmentMentions": {
     "Nursing": 2550,
@@ -78,16 +78,16 @@
   "hourlyDistributionIST": {
     "0": 1031,
     "1": 632,
-    "2": 356,
+    "2": 357,
     "3": 206,
     "4": 234,
     "5": 337,
-    "6": 587,
+    "6": 589,
     "7": 1003,
-    "8": 1754,
-    "9": 1949,
+    "8": 1756,
+    "9": 1956,
     "10": 2231,
-    "11": 2322,
+    "11": 2323,
     "12": 2273,
     "13": 2331,
     "14": 2168,
@@ -106,29 +106,29 @@
     "Thursday": 5308,
     "Monday": 5807,
     "Wednesday": 5253,
-    "Sunday": 4962,
-    "Saturday": 5091,
+    "Sunday": 4974,
+    "Saturday": 5092,
     "Friday": 4973
   },
   "aiEnrichment": {
-    "totalEnriched": 36332,
-    "coveragePercent": 98.25,
+    "totalEnriched": 36384,
+    "coveragePercent": 98.35,
     "languageDistribution": {
-      "en": 19054,
-      "hi-Latn": 7570,
+      "en": 19080,
+      "hi-Latn": 7583,
       "hi-Latn-en": 4888,
-      "hi": 3679,
-      "hi-en": 1131,
+      "hi": 3689,
+      "hi-en": 1134,
       "en-hi-Latn": 5,
       "en-hi": 4,
       "off_topic": 1
     },
     "intentDistribution": {
-      "information_seeking": 28920,
-      "scheduling": 4644,
+      "information_seeking": 28963,
+      "scheduling": 4652,
       "complaint": 992,
       "navigation": 969,
-      "off_topic": 412,
+      "off_topic": 413,
       "greeting": 273,
       "feedback": 92,
       "emergency": 13,
@@ -139,15 +139,15 @@
       "job_search": 1
     },
     "medicalRelevanceDistribution": {
-      "high": 15583,
-      "medium": 10919,
-      "low": 8135,
-      "none": 1695
+      "high": 15616,
+      "medium": 10925,
+      "low": 8142,
+      "none": 1701
     },
     "sentimentDistribution": {
-      "neutral": 34278,
-      "frustrated": 1086,
-      "positive": 460,
+      "neutral": 34328,
+      "frustrated": 1087,
+      "positive": 461,
       "negative": 454,
       "concerned": 26,
       "inquiry": 13,
@@ -162,18 +162,18 @@
       "information_seeking": 1
     },
     "answerQualityDistribution": {
-      "adequate": 14033,
-      "partial": 9291,
-      "comprehensive": 7560,
-      "deflected": 5432,
+      "adequate": 14045,
+      "partial": 9317,
+      "comprehensive": 7562,
+      "deflected": 5444,
       "incorrect": 16
     },
     "userTypeDistribution": {
-      "patient": 14741,
-      "student": 12893,
+      "patient": 14776,
+      "student": 12900,
       "unknown": 4764,
-      "visitor": 1836,
-      "staff": 1770,
+      "visitor": 1843,
+      "staff": 1773,
       "faculty": 265,
       "applicant": 34,
       "job_seeker": 12,
@@ -183,5 +183,5 @@
       "prospective_student": 2
     }
   },
-  "lastUpdated": "2026-12-12T17:51:54.011Z"
+  "lastUpdated": "2026-12-13T06:12:34.605Z"
 }

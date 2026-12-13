@@ -3194,6 +3194,44 @@
       "ai_user_type_guess": null
     },
     {
+      "id": "qa_f76af5de98ff4cff8395b0624f21dc75",
+      "question": "For recruitment",
+      "answer": "For recruitment-related information and recent notices at King George's Medical University (KGMU), please check the following official links:\n\n- **Latest Recruitment Notice:** [Application are invited from eligible India citizens for the following position under the SIB SHInE](https://www.kgmu.org/upload_file/user_download/728ca20147d6892fefa5185cc64034cc.pdf)\n- **Advertisement Notice:** [Advertisement Notice (Nov 21)](https://www.kgmu.org/upload_file/user_download/bbd70cdb75a2d98a39f3badccb4d151b.pdf)\n- **Main Website:** [www.kgmu.org](https://www.kgmu.org)",
+      "timestamp": "2026-12-12T20:40:55.909Z",
+      "consent": true,
+      "consentTimestamp": "2026-12-12T20:40:41.655Z",
+      "language_detected": "en",
+      "code_mix_ratio": 0,
+      "category": "career",
+      "question_type": "factual",
+      "response_type": "referral",
+      "department_mentioned": null,
+      "query_complexity": "simple",
+      "bot_answered": true,
+      "session_id": "session_23432",
+      "is_followup": false,
+      "question_length_chars": 15,
+      "question_length_words": 2,
+      "answer_length_chars": 564,
+      "answer_length_words": 48,
+      "hour_utc": 20,
+      "hour_ist": 2,
+      "day_of_week": "Saturday",
+      "is_weekend": true,
+      "answer_has_links": true,
+      "answer_has_list": true,
+      "ai_language": null,
+      "ai_language_confidence": null,
+      "ai_intent": null,
+      "ai_medical_relevance": null,
+      "ai_sentiment": null,
+      "ai_question_translated_en": null,
+      "ai_answer_quality": null,
+      "ai_topic_tags": null,
+      "ai_requires_followup": false,
+      "ai_user_type_guess": null
+    },
+    {
       "id": "qa_f949d46682b845238f05cc08e21ea3aa",
       "question": "How to meet Dr. Amit Chaudhary",
       "answer": "To meet Dr. Amit Chaudhary (Assistant Professor in Cardiovascular & Thoracic Surgery / CTVS), you can visit his department during OPD hours or check his department schedule. \n\n- **Department:** [Cardiovascular & Thoracic Surgery](https://www.kgmu.org/department_details.php?dept_id=34&dept_type=2)\n- **Email:** dr.pviswakarma@gmail.com\n\n**OPD Booking Steps:**\n1. Online registration is mandatory. Book an appointment via the [Online Registration System (ORS)](https://ors.gov.in) or the ABHA app.\n2. Alternatively, you can book via SMS by sending `Appointment [Patient Name]` to **8887019134**.\n3. The OPD slip fee is ₹50. Please ensure you pre-book to avoid long wait times, as registration counters close at 1:00 PM sharp. Outside-city patients should bring a valid referral for the specific department. \n\n*Disclaimer: I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.*",
@@ -3270,5 +3308,5 @@
       "ai_user_type_guess": null
     }
   ],
-  "totalEntries": 86
+  "totalEntries": 87
 }
