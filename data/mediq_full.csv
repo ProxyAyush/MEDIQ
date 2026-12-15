@@ -296277,8 +296277,8 @@ qa_0a58f961fa2146069685ab20ccffb2c3,,how can i get report online,"To check your 
 If you are looking for patient lab reports or hospital investigations, online availability may vary, and you may need to collect physical reports from the respective hospital counter or department. For further assistance, you can contact the KGMU help line at 0522-2258880.",2026-12-09T07:01:50.867Z,true,2026-12-09T07:01:23.676Z,en,0,general,procedural,referral,,moderate,true,session_23288,false,27,6,482,65,7,12,Wednesday,false,true,false,en,0.99,information_seeking,high,neutral,How can I get the report online?,partial,report;online;lab,true,patient
 qa_0c10288fca5d4c3cb065b0d073f29104,,blood test report,"For blood test and laboratory reports at KGMU, online availability depends on the specific department and hospital wing where your sample was tested. 
 
-If your reports are not accessible online, you can collect them directly from the respective sample collection or reporting counter at the hospital using your patient receipt/registration slip. For further inquiries, you can contact the KGMU helpline at 0522-2258880 or 0522-3539333.",2026-12-09T07:02:24.832Z,true,2026-12-09T07:01:23.676Z,en,0,general,factual,direct_answer,Pathology,simple,true,session_23288,true,17,3,435,64,7,12,Wednesday,false,false,false,,,,,,,,,false,
-qa_0fed2698049941ce908ffe3282b264e9,,Mujhe eligibility bto,"For specific eligibility criteria for nursing positions or other job openings at King George's Medical University (KGMU), please refer to the detailed advertisement linked in the specific recruitment notice on the [KGMU Notice Board](https://kgmu.org/kgmu_notice_board.php) or check the current openings in the [SIB SHInE Recruitment Notice](https://www.kgmu.org/upload_file/user_download/728ca20147d6892fefa5185cc64034cc.pdf).",2026-12-09T08:58:57.248Z,true,2026-12-09T08:58:07.950Z,en,0,admissions,factual,referral,,simple,true,session_23289,false,21,3,427,45,8,14,Wednesday,false,true,false,,,,,,,,,false,
+If your reports are not accessible online, you can collect them directly from the respective sample collection or reporting counter at the hospital using your patient receipt/registration slip. For further inquiries, you can contact the KGMU helpline at 0522-2258880 or 0522-3539333.",2026-12-09T07:02:24.832Z,true,2026-12-09T07:01:23.676Z,en,0,general,factual,direct_answer,Pathology,simple,true,session_23288,true,17,3,435,64,7,12,Wednesday,false,false,false,en,0.99,information_seeking,high,neutral,Blood test report,adequate,blood test;lab reports;hospital procedures,false,patient
+qa_0fed2698049941ce908ffe3282b264e9,,Mujhe eligibility bto,"For specific eligibility criteria for nursing positions or other job openings at King George's Medical University (KGMU), please refer to the detailed advertisement linked in the specific recruitment notice on the [KGMU Notice Board](https://kgmu.org/kgmu_notice_board.php) or check the current openings in the [SIB SHInE Recruitment Notice](https://www.kgmu.org/upload_file/user_download/728ca20147d6892fefa5185cc64034cc.pdf).",2026-12-09T08:58:57.248Z,true,2026-12-09T08:58:07.950Z,en,0,admissions,factual,referral,,simple,true,session_23289,false,21,3,427,45,8,14,Wednesday,false,true,false,hi-Latn,0.98,information_seeking,low,neutral,Tell me the eligibility,partial,eligibility;recruitment;nursing,true,student
 qa_163289e1646d4b8481e659cc1f4ecd4d,,Sir mujhe refer karwana tha,"KGMU में OPD दिखाने के लिए बाहर के मरीजों को संबंधित विभाग का वैध रेफरल (Valid Referral) लाना अनिवार्य होता है। 
 
 आप ऑनलाइन रजिस्ट्रेशन करा सकते हैं या सीधे KGMU OPD आ सकते हैं:
@@ -296288,7 +296288,7 @@ qa_163289e1646d4b8481e659cc1f4ecd4d,,Sir mujhe refer karwana tha,"KGMU में
 
 कृपया अपना आधार कार्ड और मोबाइल नंबर साथ रखें। अधिक जानकारी के लिए [www.kgmu.org](https://www.kgmu.org) देखें।
 
-*मैं चिकित्सा सलाह नहीं दे सकता। कृपया उचित मार्गदर्शन के लिए KGMU OPD के डॉक्टर से परामर्श करें।*",2026-12-09T10:47:41.378Z,true,2026-12-09T10:47:13.928Z,en,0,general,factual,direct_answer,,moderate,true,session_23290,false,27,5,518,82,10,16,Wednesday,false,true,true,,,,,,,,,false,
+*मैं चिकित्सा सलाह नहीं दे सकता। कृपया उचित मार्गदर्शन के लिए KGMU OPD के डॉक्टर से परामर्श करें।*",2026-12-09T10:47:41.378Z,true,2026-12-09T10:47:13.928Z,en,0,general,factual,direct_answer,,moderate,true,session_23290,false,27,5,518,82,10,16,Wednesday,false,true,true,hi,0.96,information_seeking,high,neutral,"Sir, I wanted to get a referral.",partial,referral;OPD,true,patient
 qa_17ec9da9d2954c66b23bd657cd2726c7,,how to admit patient?,"To admit a patient at King George's Medical University (KGMU), please follow these steps:
 
 1. **Consult an OPD Doctor:** 
@@ -296307,7 +296307,7 @@ qa_17ec9da9d2954c66b23bd657cd2726c7,,how to admit patient?,"To admit a patient a
 4. **Billing & Registration:**
    - Take the admission order to the respective ward or admission counter to complete registration, pay applicable charges (such as the admission fee of `₹250`), and be assigned a bed.
 
-*Note: For your safety and to protect your privacy, please avoid sharing personal health records or patient identification details in this chat.*",2026-12-09T11:12:01.357Z,true,2026-12-09T11:11:38.559Z,en,0,general,procedural,direct_answer,,simple,true,session_23291,false,21,4,1178,171,11,16,Wednesday,false,false,true,,,,,,,,,false,
+*Note: For your safety and to protect your privacy, please avoid sharing personal health records or patient identification details in this chat.*",2026-12-09T11:12:01.357Z,true,2026-12-09T11:11:38.559Z,en,0,general,procedural,direct_answer,,simple,true,session_23291,false,21,4,1178,171,11,16,Wednesday,false,false,true,en,0.99,information_seeking,high,neutral,how to admit patient?,partial,admission;patient,true,patient
 qa_18602ed2ee224709a7a6aa440023d478,,What is the process,"To know the exact process and eligibility criteria for a BPT internship at KGMU, please check the official guidelines on the [KGMU website](https://www.kgmu.org) or visit the [Courses and Admissions section](https://www.kgmu.org/courses_admission.php). 
 
 Generally, the process involves:
@@ -296315,7 +296315,7 @@ Generally, the process involves:
 2. Meeting the eligibility and training requirements set by the university.
 3. Getting approval from the relevant department (Physical Medicine & Rehabilitation / DPMR).
 
-For specific inquiries, you can contact the Registrar Office at **0522-2253171** or the KGMU Helpline at **0522-2258880**.",2026-12-09T10:34:05.702Z,true,2026-12-09T10:32:50.301Z,en,0,general,procedural,referral,,simple,true,session_23292,false,19,4,677,87,10,16,Wednesday,false,true,true,,,,,,,,,false,
+For specific inquiries, you can contact the Registrar Office at **0522-2253171** or the KGMU Helpline at **0522-2258880**.",2026-12-09T10:34:05.702Z,true,2026-12-09T10:32:50.301Z,en,0,general,procedural,referral,,simple,true,session_23292,false,19,4,677,87,10,16,Wednesday,false,true,true,en,0.99,information_seeking,high,neutral,What is the process,partial,internship;bpt;admissions,true,student
 qa_19e686dd5a204b1fa04aa5691d054396,,Apointment,"To book an OPD appointment at KGMU, online registration is mandatory. Pre-booking is strongly recommended, and the registration counter closes at 1:00 PM sharp. The OPD slip fee is ₹50.
 
 ### Booking Methods:
@@ -296338,7 +296338,7 @@ qa_19e686dd5a204b1fa04aa5691d054396,,Apointment,"To book an OPD appointment at K
 **Important Notes:**
 - **Timings:** Monday to Friday (9:00 AM – 1:00 PM); Saturday (9:00 AM – 12:00 PM); closed on Sundays.
 - **Helpline Numbers:** 0522-2258880 or 0522-3539333.
-- **Referral:** Patients coming from outside Lucknow must bring a valid referral for the specific department.",2026-12-09T20:38:29.262Z,true,2026-12-09T20:37:39.472Z,en,0,general,factual,referral,,simple,true,session_23293,false,10,1,1233,192,20,2,Wednesday,false,true,true,,,,,,,,,false,
+- **Referral:** Patients coming from outside Lucknow must bring a valid referral for the specific department.",2026-12-09T20:38:29.262Z,true,2026-12-09T20:37:39.472Z,en,0,general,factual,referral,,simple,true,session_23293,false,10,1,1233,192,20,2,Wednesday,false,true,true,en,0.99,information_seeking,high,neutral,Apointment,adequate,appointment;opd;booking,false,patient
 qa_1a77ddc20a4840fc8b61772981cd9078,,नस एवं हड्डी से संबंधित डॉक्टर के नाम एवं मरीज को देखने का टाइम और दिन,"KGMU में नस (Neurology / Neurosurgery) एवं हड्डी (Orthopedic Surgery / DPMR) से संबंधित विभागों के डॉक्टर, उनके ओपीडी के दिन और समय की जानकारी इस प्रकार है:
 
 ### 1. न्यूरोलॉजी विभाग (Nerve / नस संबंधित रोग)
@@ -299732,9 +299732,17 @@ qa_0649cabb3fd84b8da317e100a0bef6e1,,I wanted to book an appointment in kgmu,"To
 - OPD timings are Monday to Friday (9:00 AM–1:00 PM) and Saturday (9:00 AM–12:00 PM); closed on Sundays.
 - Patients coming from outside Lucknow must bring a valid referral letter for the specific department.
 - For helpline assistance, you can call **0522-2258880** or **0522-3539333**.",2026-12-15T07:48:39.884Z,true,2026-12-15T07:48:15.588Z,en,0,appointment,factual,referral,,moderate,true,session_23533,false,39,8,1176,180,7,13,Tuesday,false,true,true,,,,,,,,,false,
+qa_06df2d08c31241f5a3aa687a9b18d540,,इमरजेंसी में मैं कार्डियोलॉजी दिखाया क्या अब ओपीडी में दिखाना होगा,"हाँ, इमरजेंसी (ट्रॉमा सेंटर) में उपचार के बाद यदि आपको फॉलो-अप की सलाह दी गई है, तो आपको संबंधित ओपीडी (OPD) में दिखाना होगा।
+
+कार्डियोलॉजी विभाग की ओपीडी के लिए आपको ऑनलाइन पंजीकरण करना होगा:
+1. **पंजीकरण:** आप [ORS (ors.gov.in)](https://ors.gov.in) पोर्टल के माध्यम से या 'ABHA' हेल्थ केयर ऐप का उपयोग करके ओपीडी के लिए अपॉइंटमेंट ले सकते हैं।
+2. **पर्ची शुल्क:** ऑनलाइन या ऑफलाइन पंजीकरण के लिए ओपीडी शुल्क ₹50 है।
+3. **महत्वपूर्ण:** यदि आप बाहर से आए हैं, तो कृपया विभाग के लिए एक वैध रेफरल पत्र (Referral Letter) साथ लाएं। 
+
+यदि आप अभी भी काफी अस्वस्थ महसूस कर रहे हैं या स्थिति गंभीर है, तो कृपया दोबारा ट्रॉमा सेंटर या आपातकालीन सेवाओं से संपर्क करें। मैं एक एआई हूँ और चिकित्सा सलाह नहीं दे सकता, इसलिए कृपया अपनी स्थिति के बारे में डॉक्टर से परामर्श अवश्य लें।",2026-12-15T14:48:25.777Z,true,2026-12-15T14:46:28.191Z,hi,1,general,factual,direct_answer,,moderate,true,session_23534,false,66,11,769,140,14,20,Tuesday,false,true,true,,,,,,,,,false,
 qa_0a90492a06054c818e699c1f045462fa,,Lari me Dr A Pardhan ki opd kb hoti h,"Dr. Akshaya Pradhan is a Professor (Jr.) in the Department of Cardiology (Lari Cardiology). 
 
-For specific OPD days, timings, and room allocations, please check the [KGMU Cardiology Department details](https://www.kgmu.org/department_details.php?dept_id=9&dept_type=2) or contact the Lari Cardiology PRO Office at 9415099528. You can also book appointments online through [ORS](https://ors.gov.in).",2026-12-15T08:00:01.832Z,true,2026-12-15T07:58:48.412Z,en,0,opd,factual,referral,,moderate,true,session_23534,false,37,10,398,46,8,13,Tuesday,false,true,false,,,,,,,,,false,
+For specific OPD days, timings, and room allocations, please check the [KGMU Cardiology Department details](https://www.kgmu.org/department_details.php?dept_id=9&dept_type=2) or contact the Lari Cardiology PRO Office at 9415099528. You can also book appointments online through [ORS](https://ors.gov.in).",2026-12-15T08:00:01.832Z,true,2026-12-15T07:58:48.412Z,en,0,opd,factual,referral,,moderate,true,session_23535,false,37,10,398,46,8,13,Tuesday,false,true,false,,,,,,,,,false,
 qa_0e5baf579a8b49e7b0de97bf398b9ae0,,Mujhe kuch dikhana h us hospital me,"To show a patient or consult a doctor at King George's Medical University (KGMU), online registration is mandatory before visiting the OPD. 
 
 Here is how you can book an appointment:
@@ -299747,7 +299755,19 @@ Here is how you can book an appointment:
 - **Referral:** Patients coming from outside Lucknow should bring a valid referral letter for the specific department.
 - **Location:** The main OPD is accessible via **Gate 2 (Main Hospital/OPD)** off Shah Mina Road.
 
-*Disclaimer: I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.*",2026-12-15T06:31:18.084Z,true,2026-12-15T06:30:28.370Z,en,0,general,factual,safety_redirect,,moderate,true,session_23535,false,35,7,1212,189,6,12,Tuesday,false,true,true,,,,,,,,,false,
+*Disclaimer: I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.*",2026-12-15T06:31:18.084Z,true,2026-12-15T06:30:28.370Z,en,0,general,factual,safety_redirect,,moderate,true,session_23536,false,35,7,1212,189,6,12,Tuesday,false,true,true,,,,,,,,,false,
+qa_10c1b66c390b4c45803580ff49a6300b,,We can book on phone ?,"No, slots cannot be booked over the phone. Registration for the Yellow Fever vaccination must be done in person at the Department of Community Medicine on Mondays and Thursdays between 9:00 AM and 10:00 AM. 
+
+You can refer to the official [Yellow Fever Vaccination Sessions guide](https://kgmu.org/download/yellow_fever_new.pdf) for more details.",2026-12-15T15:36:06.354Z,true,2026-12-15T15:27:49.370Z,en,0,appointment,factual,direct_answer,,moderate,true,session_23537,false,22,6,346,49,15,21,Tuesday,false,true,false,,,,,,,,,false,
+qa_1448f6da4052473d97af7ec64044d74e,,पर्ची काटने के बाद डॉ साहब को कब दिखाया जाता है,"केजीवीयू (KGMU) में ओपीडी पर्ची (OPD slip) कटने के बाद डॉक्टर साहब को दिखाने का समय इस प्रकार है:
+
+* **ओपीडी का समय:** 
+  * सोमवार से शुक्रवार: सुबह 9:00 बजे से दोपहर 1:00 बजे तक
+  * शनिवार: सुबह 9:00 बजे से दोपहर 12:00 बजे तक
+  * रविवार: ओपीडी बंद रहती है (केवल इमरजेंसी सेवाएं चालू रहती हैं)।
+* **पर्ची काउंटर का समय:** पर्ची या टिकट काउंटर दोपहर 1:00 बजे तक ही खुला रहता है, इसलिए कृपया समय से पहले अपनी पर्ची बनवा लें।
+
+पर्ची बनवाने के बाद तुरंत संबंधित विभाग के डॉक्टर के पास कक्ष (Room) में जाकर अपनी बारी का इंतजार करें। यदि आपको डॉक्टर के बैठने के स्थान या कमरे के बारे में जानकारी चाहिए, तो आप संबंधित मंजिल पर बने बोर्ड देख सकते हैं या अस्पताल के कर्मचारियों से पूछ सकते हैं।",2026-12-15T14:49:43.347Z,true,2026-12-15T14:46:28.191Z,hi,1,general,factual,direct_answer,,moderate,true,session_23534,true,47,11,685,135,14,20,Tuesday,false,false,true,,,,,,,,,false,
 qa_193e31c312cb48ae973e3255e3c7d80e,,But I douhave any referral request,"If you do not have a referral letter, it is generally required for out-of-city patients visiting KGMU specialized departments. 
 
 To resolve this:
@@ -299756,8 +299776,17 @@ To resolve this:
    * **Help Line:** 0522-2258880 or 0522-3539333
    * **PRO Office (GM&AH):** 9415007710
 
-*I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.*",2026-12-15T07:51:12.733Z,true,2026-12-15T07:49:39.958Z,en,0,general,factual,safety_redirect,,moderate,true,session_23536,false,34,6,1017,157,7,13,Tuesday,false,false,true,,,,,,,,,false,
-qa_2a974dbbbd9d487f96ec9bb292e2e469,,I want download Birth certificate original,"For obtaining an original birth certificate, please contact the relevant municipal corporation office (such as the Lucknow Municipal Corporation if the birth occurred in Lucknow/KGMU), as birth and death registrations and certificate issuance are handled by local municipal authorities rather than directly through King George's Medical University (KGMU).",2026-12-15T06:59:30.969Z,true,2026-12-15T06:58:54.707Z,en,0,general,factual,direct_answer,,moderate,true,session_23537,false,42,6,355,48,6,12,Tuesday,false,false,false,,,,,,,,,false,
+*I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.*",2026-12-15T07:51:12.733Z,true,2026-12-15T07:49:39.958Z,en,0,general,factual,safety_redirect,,moderate,true,session_23538,false,34,6,1017,157,7,13,Tuesday,false,false,true,,,,,,,,,false,
+qa_1e62ede6a7af4918b9ab32484a359c01,,Which doctor will be there,"To tell you which specific doctor will be on duty tomorrow in the Dental Department, could you please specify which exact dental sub-department or specialty you are visiting (such as Prosthodontics, Orthodontics, Periodontology, Oral Surgery, Conservative Dentistry, etc.)?",2026-12-15T16:47:57.068Z,true,2026-12-15T16:45:32.426Z,en,0,general,factual,direct_answer,,moderate,true,session_23539,false,26,5,273,38,16,22,Tuesday,false,false,false,,,,,,,,,false,
+qa_2a974dbbbd9d487f96ec9bb292e2e469,,I want download Birth certificate original,"For obtaining an original birth certificate, please contact the relevant municipal corporation office (such as the Lucknow Municipal Corporation if the birth occurred in Lucknow/KGMU), as birth and death registrations and certificate issuance are handled by local municipal authorities rather than directly through King George's Medical University (KGMU).",2026-12-15T06:59:30.969Z,true,2026-12-15T06:58:54.707Z,en,0,general,factual,direct_answer,,moderate,true,session_23540,false,42,6,355,48,6,12,Tuesday,false,false,false,,,,,,,,,false,
+qa_322f42743a034880b42841490b93670b,,it means same day registration and vaccination both,"The provided information does not specify if the vaccination is administered on the same day as registration. Since registration occurs during a limited window (9:00 AM – 10:00 AM) on Mondays and Thursdays, I recommend confirming the specific vaccination schedule with the Department of Community Medicine when you arrive for registration. 
+
+You can also refer to the [Yellow Fever Vaccination Sessions guide](https://kgmu.org/download/yellow_fever_new.pdf) for any further details provided by the university.",2026-12-15T15:52:49.080Z,true,2026-12-15T15:27:49.370Z,en,0,appointment,factual,direct_answer,,moderate,true,session_23537,true,51,8,509,70,15,21,Tuesday,false,true,false,,,,,,,,,false,
+qa_33d821f747454951a0c0f10f35212edc,,Gastro medicine department mein kal konse doctor opd mein rhenge,"For details regarding OPD room numbers, timings, and available doctors for Medical Gastroenterology at KGMU, please check the [KGMU Departments Page](https://www.kgmu.org/department.php) or contact the OPD
+ helpline. 
+
+*(Note: Medical Gastroenterology OPD days generally include Room 312 on Mon/Tues/Fri/Sat.)*",2026-12-15T15:27:14.350Z,true,2026-12-15T15:26:43.648Z,en,0,opd,factual,referral,,moderate,true,session_23541,false,64,10,310,37,15,20,Tuesday,false,true,false,,,,,,,,,false,
+qa_369169d2cb164247a7737152e9ec2958,,registeratiin Done on Monday and Thursday 9-10 am,"Yes, exactly! Registration for the Yellow Fever vaccination is done in person at the Department of Community Medicine on **Mondays and Thursdays** between **9:00 AM and 10:00 AM**.",2026-12-15T15:51:26.066Z,true,2026-12-15T15:27:49.370Z,en,0,general,factual,direct_answer,,moderate,true,session_23537,true,49,8,180,28,15,21,Tuesday,false,false,false,,,,,,,,,false,
 qa_3784629178a04fdda7681be900ee6078,,I want to visit hospital,"To visit the KGMU hospital for an OPD consultation, please note the following essential details:
 
 - **Online registration is mandatory** before your visit. You can book an appointment through [ORS (Online Registration System)](https://ors.gov.in) or via the ABHA/Health Care App.
@@ -299770,7 +299799,15 @@ qa_3784629178a04fdda7681be900ee6078,,I want to visit hospital,"To visit the KGMU
 
 If you have an emergency, please head directly to the Trauma Centre through Gate 14. 
 
-For more details, you can visit the main website at [www.kgmu.org](https://www.kgmu.org).",2026-12-15T11:15:17.626Z,true,2026-12-15T11:13:58.176Z,en,0,general,factual,referral,,moderate,true,session_23538,false,24,5,889,136,11,16,Tuesday,false,true,true,,,,,,,,,false,
+For more details, you can visit the main website at [www.kgmu.org](https://www.kgmu.org).",2026-12-15T11:15:17.626Z,true,2026-12-15T11:13:58.176Z,en,0,general,factual,referral,,moderate,true,session_23542,false,24,5,889,136,11,16,Tuesday,false,true,true,,,,,,,,,false,
+qa_3cae4a4027c84917815608bcfc8a32de,,Student office portal guildine,"For official student portal guidelines, notices, and important academic updates at King George's Medical University (KGMU), you can visit the main website and dedicated resource sections:
+
+- **Main Website:** [www.kgmu.org](https://www.kgmu.org)
+- **Admissions & Courses:** [Courses & Admission](https://www.kgmu.org/courses_admission.php)
+- **Examination Results:** [Examination Results](https://kgmu.org/kgmu_result/examination_result.php)
+- **Exam Schemes:** [Exam Schemes](https://kgmu.org/exam_scheme.php)
+- **Notice Board:** [Notice Board](https://kgmu.org/kgmu_notice_board.php)
+- **Registrar Office Contact:** 0522-2253171",2026-12-15T14:56:17.192Z,true,2026-12-15T14:54:40.184Z,en,0,general,factual,referral,,simple,true,session_23543,false,30,4,630,57,14,20,Tuesday,false,true,true,,,,,,,,,false,
 qa_3ffe617576d040b2bf2cb1bbce68f237,,डॉ से ओपनमेंट कैसे ले,"KGMU में डॉक्टर से अपॉइंटमेंट (OPD पंजीकरण) लेने के लिए आप निम्नलिखित तरीकों का उपयोग कर सकते हैं:
 
 1. **ऑनलाइन बुकिंग (ORS पोर्टल):**
@@ -299792,17 +299829,17 @@ qa_3ffe617576d040b2bf2cb1bbce68f237,,डॉ से ओपनमेंट कै�
 - ऑनलाइन पंजीकरण अनिवार्य है।
 - ओपीडी पर्ची का शुल्क ₹50 है।
 - ओपीडी का समय: सोमवार से शुक्रवार (सुबह 9:00 बजे से दोपहर 1:00 बजे तक) और शनिवार (सुबह 9:00 बजे से दोपहर 12:00 बजे तक)। रविवार को ओपीडी बंद रहती है। 
-- पर्ची काउंटर दोपहर 1:00 बजे बंद हो जाता है। शहर से बाहर के मरीजों को संबंधित विभाग के लिए वैध रेफरल पत्र लाना अनिवार्य है।",2026-12-15T09:18:43.400Z,true,2026-12-15T09:17:57.042Z,hi,1,general,factual,direct_answer,,moderate,true,session_23539,false,21,5,1189,210,9,14,Tuesday,false,true,true,,,,,,,,,false,
+- पर्ची काउंटर दोपहर 1:00 बजे बंद हो जाता है। शहर से बाहर के मरीजों को संबंधित विभाग के लिए वैध रेफरल पत्र लाना अनिवार्य है।",2026-12-15T09:18:43.400Z,true,2026-12-15T09:17:57.042Z,hi,1,general,factual,direct_answer,,moderate,true,session_23544,false,21,5,1189,210,9,14,Tuesday,false,true,true,,,,,,,,,false,
 qa_421ad073ce8e41ef91febe78c80e8f33,,"Hello Sir/Ma'am,
 
 I am a NEET PG aspirant seeking information about MS Ophthalmology at KGMU Lucknow.
 
 Could you please share the contact number of a current MS Ophthalmology JR1/JR2 resident so I can ask about clinical exposure, surgical hands-on experience, academics and residency workload?
 
-Thank you.","You're welcome! If you have any more questions about KGMU, don't hesitate to ask. | ""आपका स्वागत है! यदि आपके पास KGMU के बारे में और प्रश्न हैं, तो पूछने में संकोच न करें।""",2026-12-15T03:16:32.720Z,true,2026-12-15T03:16:16.473Z,en,0,admissions,factual,direct_answer,Surgery,complex,true,session_23540,false,305,46,173,34,3,8,Tuesday,false,false,false,,,,,,,,,false,
+Thank you.","You're welcome! If you have any more questions about KGMU, don't hesitate to ask. | ""आपका स्वागत है! यदि आपके पास KGMU के बारे में और प्रश्न हैं, तो पूछने में संकोच न करें।""",2026-12-15T03:16:32.720Z,true,2026-12-15T03:16:16.473Z,en,0,admissions,factual,direct_answer,Surgery,complex,true,session_23545,false,305,46,173,34,3,8,Tuesday,false,false,false,,,,,,,,,false,
 qa_42a70e56015d47048c5a85aa12b3d159,,Tommorow opd chalengi neurosurgery and plastic surgeons ki,"Yes, Neurosurgery OPD is available on Monday to Friday (Rooms 322), and Plastic Surgery OPD is available on Monday, Wednesday, and Friday (Rooms 320, 321) on the third floor. 
 
-Please note that online registration via [ORS](https://ors.gov.in) or offline token generation with a valid Aadhaar and mobile number is mandatory, and the OPD ticket counter closes at 1:00 PM sharp.",2026-12-15T07:48:05.422Z,true,2026-12-15T07:47:24.555Z,en,0,opd,factual,direct_answer,,moderate,true,session_23541,false,58,8,376,59,7,13,Tuesday,false,true,false,,,,,,,,,false,
+Please note that online registration via [ORS](https://ors.gov.in) or offline token generation with a valid Aadhaar and mobile number is mandatory, and the OPD ticket counter closes at 1:00 PM sharp.",2026-12-15T07:48:05.422Z,true,2026-12-15T07:47:24.555Z,en,0,opd,factual,direct_answer,,moderate,true,session_23546,false,58,8,376,59,7,13,Tuesday,false,true,false,,,,,,,,,false,
 qa_45fcc15fe67d4564afeab0b1f7a35c01,,Mai bachoon ki opd or unke doctors k time table chahta hu,"Pediatrics OPD services at KGMU operate on the fourth floor (Rooms 402 and 403) from Monday to Saturday. 
 
 ### OPD Timings
@@ -299824,7 +299861,7 @@ qa_45fcc15fe67d4564afeab0b1f7a35c01,,Mai bachoon ki opd or unke doctors k time t
 - **Dr. Neeraj Anand** — Asst Prof ([Email](mailto:drneeraj05@kgmcindia.edu))
 
 ### How to Book an Appointment
-Online registration via the [ORS Portal](https://ors.gov.in) is mandatory. The OPD registration fee is ₹50. For complete department details, visit the [KGMU Pediatrics Department Page](https://www.kgmu.org/department_details.php?dept_id=6&dept_type=2).",2026-12-15T03:50:51.062Z,true,2026-12-15T03:50:07.500Z,en,0,opd,factual,referral,,moderate,true,session_23542,false,57,12,1574,182,3,9,Tuesday,false,true,true,,,,,,,,,false,
+Online registration via the [ORS Portal](https://ors.gov.in) is mandatory. The OPD registration fee is ₹50. For complete department details, visit the [KGMU Pediatrics Department Page](https://www.kgmu.org/department_details.php?dept_id=6&dept_type=2).",2026-12-15T03:50:51.062Z,true,2026-12-15T03:50:07.500Z,en,0,opd,factual,referral,,moderate,true,session_23547,false,57,12,1574,182,3,9,Tuesday,false,true,true,,,,,,,,,false,
 qa_47f841e95e674c52affa90dd2446159c,,Opd,"For OPD appointments and information at King George's Medical University (KGMU):
 
 * **Timings:** Monday to Friday (9:00 AM – 1:00 PM), Saturday (9:00 AM – 12:00 PM); closed on Sundays. The registration counter closes at 1:00 PM sharp.
@@ -299837,7 +299874,38 @@ qa_47f841e95e674c52affa90dd2446159c,,Opd,"For OPD appointments and information a
   * Pre-booking is strongly recommended to avoid long wait times.
   * Patients from outside Lucknow must bring a valid medical referral for the specific department.
 
-*I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.*",2026-12-15T05:57:39.317Z,true,2026-12-15T05:57:14.169Z,en,0,opd,factual,safety_redirect,,simple,true,session_23543,false,3,1,987,151,5,11,Tuesday,false,true,true,,,,,,,,,false,
+*I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.*",2026-12-15T05:57:39.317Z,true,2026-12-15T05:57:14.169Z,en,0,opd,factual,safety_redirect,,simple,true,session_23548,false,3,1,987,151,5,11,Tuesday,false,true,true,,,,,,,,,false,
+qa_4ecbd9c9baf14ea091f7e302654516a0,,2 DAYS  NEWBORN BABY  FEED NHI KR PA RHI NECK ME PROBLEM H,"I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or visit the emergency services immediately, as feeding difficulties and physical issues in a 2-day-old newborn require urgent pediatric medical evaluation.
+
+For emergency cases, please go to the Trauma Centre through **Gate 14**.
+
+Also, please avoid sharing personal details or medical records in this chat for your safety.",2026-12-15T17:57:06.068Z,true,2026-12-15T17:56:05.281Z,en,0,general,factual,safety_redirect,,complex,true,session_23549,false,58,13,405,62,17,23,Tuesday,false,false,false,,,,,,,,,false,
+qa_4f3267e6c38a4738800651872871f53f,,Need to take vaccine for yellow fever,"For Yellow Fever vaccination at KGMU:
+
+* **Location:** Department of Community Medicine
+* **Days:** Monday and Thursday
+* **Registration Timing:** 9:00 AM – 10:00 AM
+* **Official Information Link:** [Yellow Fever Vaccination Sessions](https://kgmu.org/download/yellow_fever_new.pdf)
+
+Please ensure you bring the necessary identification and reach out during the registration window
+.",2026-12-15T15:28:26.045Z,true,2026-12-15T15:27:49.370Z,en,0,general,factual,direct_answer,,moderate,true,session_23537,true,37,7,383,48,15,20,Tuesday,false,true,true,,,,,,,,,false,
+qa_5018f184609946fc843752fae3f90d9e,,Dr afroz alam ansari,"Here is the information available for Dr. Afroz Alam Ansari in the Department of Paediatric and Preventive Dentistry at KGMU:
+
+- **Name:** Dr. Afroz Alam Ansari
+- **Qualifications:** BDS, MDS
+- **Position:** Professor
+- **Specialization / Areas of Work:** Examination, Diagnosis and Treatment planning
+- **Email:** afrozalamansari@rediff mail.com
+
+*Please note: Specific daily room assignments and outpatient availability can vary due to surgeries, academic duties, or rotations. It is recommended to confirm daily availability directly at the department or via the KGMU helpdesk.*",2026-12-15T16:49:10.559Z,true,2026-12-15T16:45:32.426Z,en,0,general,factual,direct_answer,,simple,true,session_23539,true,20,4,581,82,16,22,Tuesday,false,false,true,,,,,,,,,false,
+qa_5925276c05df472bb0d4b144aeb649d4,,Child ko dentist ko dikhana hai kis department me dikhaya Jaye,"बच्चों के दंत रोगों के उपचार के लिए आप KGMU के **Paediatric and Preventive Dentistry** विभाग में जा सकते हैं।
+
+आप अपनी सुविधानुसार निम्नलिखित तरीके से अपॉइंटमेंट ले सकते हैं:
+* **ऑनलाइन:** [ors.gov.in](https://ors.gov.in) पर जाकर अपॉइंटमेंट बुक करें।
+* **SMS द्वारा:** `APPOINTMENT <NAME>` लिखकर 8887019134 पर भेजें।
+* **पर्ची काउंटर:** OPD के लिए रजिस्ट्रेशन अनिवार्य है। अस्पताल में सुबह 9:00 बजे से दोपहर 1:00 बजे के बीच अपना आधार कार्ड और मोबाइल नंबर साथ लेकर आएं।
+
+**नोट:** कृपया किसी भी प्रकार की चिकित्सीय सलाह या इलाज के लिए सीधे विभाग में जाकर डॉक्टर से मिलें। आप अपनी सुरक्षा के लिए चैट में कोई भी निजी जानकारी (जैसे आधार नंबर या फोन नंबर) साझा न करें।",2026-12-15T14:28:57.393Z,true,2026-12-15T14:28:03.063Z,en,0,departments,factual,direct_answer,Pediatrics,moderate,true,session_23550,false,62,11,662,115,14,19,Tuesday,false,true,true,,,,,,,,,false,
 qa_5a63d3f52250488bb057d6958c2d3561,,book my appointment,"I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.
 
 To book an OPD appointment at KGMU, online registration is mandatory. You can use any of the following methods:
@@ -299847,18 +299915,21 @@ To book an OPD appointment at KGMU, online registration is mandatory. You can us
 - **SMS:** Send `Appointment [Patient Name]` to **8887019134**.
 - **Walk-in:** Bring your Aadhaar number and active mobile number to complete OTP verification, collect a physical token, pay the ₹50 fee, and collect your OPD slip at the counter (counters close at 1:00 PM sharp).
 
-For assistance, you can contact the KGMU helpline at **0522-2258880** or **0522-3539333**.",2026-12-15T07:36:27.345Z,true,2026-12-15T07:36:12.816Z,en,0,appointment,factual,safety_redirect,,simple,true,session_23544,false,19,3,998,155,7,13,Tuesday,false,true,true,,,,,,,,,false,
+For assistance, you can contact the KGMU helpline at **0522-2258880** or **0522-3539333**.",2026-12-15T07:36:27.345Z,true,2026-12-15T07:36:12.816Z,en,0,appointment,factual,safety_redirect,,simple,true,session_23551,false,19,3,998,155,7,13,Tuesday,false,true,true,,,,,,,,,false,
+qa_5c78416480954ec683c12918fc7de4f6,,vacccine will be give daily,"No, the vaccine is not given daily. Registration takes place on **Mondays and Thursdays between 9:00 AM and 10:00 AM** at the Department of Community Medicine. 
+
+You can check the official guidelines for more details: [Yellow Fever Vaccination Sessions guide](https://kgmu.org/download/yellow_fever_new.pdf).",2026-12-15T15:52:07.585Z,true,2026-12-15T15:27:49.370Z,en,0,general,factual,referral,,moderate,true,session_23537,true,27,5,308,40,15,21,Tuesday,false,true,false,,,,,,,,,false,
 qa_60bfd3f5f46040eebb309cf726fba484,,Badri vishal divedi,"|Name|Qualifications|Position|Specialization||Email|
 |---|---|---|---|---|---|
 |Dr. S. K. Dwivedi|MD, DM(Cardio), FSCAI|HOD|Interventional Cardiology, Electrophysiology||skdwivedi@kgmcindia.edu|
 
-If you meant another faculty member or department, please let me know.",2026-12-15T11:14:17.067Z,true,2026-12-15T11:13:58.176Z,en,0,general,factual,direct_answer,,simple,true,session_23538,true,19,3,266,22,11,16,Tuesday,false,false,false,,,,,,,,,false,
+If you meant another faculty member or department, please let me know.",2026-12-15T11:14:17.067Z,true,2026-12-15T11:13:58.176Z,en,0,general,factual,direct_answer,,simple,true,session_23542,true,19,3,266,22,11,16,Tuesday,false,false,false,,,,,,,,,false,
 qa_6114e6bdddd94270894ec2368e9d3c9e,,Vaha ke doctor ke number chayiye,"You can find the contact numbers for KGMU doctors and departments through the following official directory links:
 
 - **IP Phone Directory:** [kgmu.org/ipphonedirctory.php](https://kgmu.org/ipphonedirctory.php)
 - **PRO Offices & Important Contact Numbers:** [kgmu.org/imp_numbers.php](https://kgmu.org/imp_numbers.php)
 
-You can also check individual faculty details by visiting the specific department pages on the main website at [www.kgmu.org](https://www.kgmu.org).",2026-12-15T10:29:59.609Z,true,2026-12-15T10:29:08.276Z,en,0,contact,factual,referral,,moderate,true,session_23545,false,32,6,467,49,10,15,Tuesday,false,true,true,,,,,,,,,false,
+You can also check individual faculty details by visiting the specific department pages on the main website at [www.kgmu.org](https://www.kgmu.org).",2026-12-15T10:29:59.609Z,true,2026-12-15T10:29:08.276Z,en,0,contact,factual,referral,,moderate,true,session_23552,false,32,6,467,49,10,15,Tuesday,false,true,true,,,,,,,,,false,
 qa_6a7e6767a4814044a5800fe39fdd3108,,क्या फेफड़ों का सर्जरी होती है,"हाँ, किंग
  जॉर्ज मेडिकल यूनिवर्सिटी (KGMU) में फेफड़ों और छाती से जुड़ी सर्जरी की जाती है। 
 
@@ -299870,7 +299941,7 @@ qa_6a7e6767a4814044a5800fe39fdd3108,,क्या फेफड़ों का �
 
 परामर्श और ओपीडी (OPD) समय की जानकारी के लिए कृपया मुख्य वेबसाइट [www.kgmu.org](https://www.kgmu.org) पर जाएँ या [ORS पोर्टल](https://ors.gov.in) के माध्यम से ऑनलाइन पंजीकरण करें। 
 
-*मैं चिकित्सा सलाह या उपचार के संबंध में व्यक्तिगत सुझाव नहीं दे सकता। किसी भी चिकित्सीय परामर्श के लिए कृपया KGMU OPD या किसी योग्य डॉक्टर से संपर्क करें। साथ ही, अपनी सुरक्षा के लिए चैट में व्यक्तिगत विवरण साझा करने से बचें।*",2026-12-15T04:49:31.511Z,true,2026-12-15T04:48:33.143Z,hi,1,general,factual,direct_answer,,moderate,true,session_23546,false,30,6,964,112,4,10,Tuesday,false,true,true,,,,,,,,,false,
+*मैं चिकित्सा सलाह या उपचार के संबंध में व्यक्तिगत सुझाव नहीं दे सकता। किसी भी चिकित्सीय परामर्श के लिए कृपया KGMU OPD या किसी योग्य डॉक्टर से संपर्क करें। साथ ही, अपनी सुरक्षा के लिए चैट में व्यक्तिगत विवरण साझा करने से बचें।*",2026-12-15T04:49:31.511Z,true,2026-12-15T04:48:33.143Z,hi,1,general,factual,direct_answer,,moderate,true,session_23553,false,30,6,964,112,4,10,Tuesday,false,true,true,,,,,,,,,false,
 qa_6c040d67e88d45f698062bc9dd1f5c8d,,Call nhi lg raha hai,"I'm sorry to hear that you are having trouble reaching them by phone. 
 
 Since phone lines can sometimes be busy,
@@ -299880,15 +299951,17 @@ Since phone lines can sometimes be busy,
 * **PRO Offices:** For specific administrative or department queries, you can reach out to the PRO offices listed on the [PRO/CUG Directory](https://www.kgmu.org/pro_cug.php) page.
 * **Main Website:** Visit the [Orthopedic Surgery Department](https://www.kgmu.org/department_details.php?dept_id=22&dept_type=2) page for more information.
 
-If you have any other questions regarding KGMU facilities, departments, or routes, feel free to ask!",2026-12-15T05:22:30.998Z,true,2026-12-15T05:21:13.216Z,en,0,contact,factual,referral,,moderate,true,session_23547,false,20,5,794,111,5,10,Tuesday,false,true,true,,,,,,,,,false,
-qa_6cd22e256581402c8e4f21059cd002d1,,Karvane ka Kitna charge hai bhinga shravasti mein Kitna charge padega,"Sorry, please ask an appropriate question related to KGMU.",2026-12-15T07:02:58.392Z,true,2026-12-15T07:02:14.107Z,en,0,fees,factual,direct_answer,,moderate,true,session_23548,false,69,11,58,9,7,12,Tuesday,false,false,false,,,,,,,,,false,
+If you have any other questions regarding KGMU facilities, departments, or routes, feel free to ask!",2026-12-15T05:22:30.998Z,true,2026-12-15T05:21:13.216Z,en,0,contact,factual,referral,,moderate,true,session_23554,false,20,5,794,111,5,10,Tuesday,false,true,true,,,,,,,,,false,
+qa_6cd22e256581402c8e4f21059cd002d1,,Karvane ka Kitna charge hai bhinga shravasti mein Kitna charge padega,"Sorry, please ask an appropriate question related to KGMU.",2026-12-15T07:02:58.392Z,true,2026-12-15T07:02:14.107Z,en,0,fees,factual,direct_answer,,moderate,true,session_23555,false,69,11,58,9,7,12,Tuesday,false,false,false,,,,,,,,,false,
+qa_705e601aec1146e58ebbf44256f5eccc,,Pls clear the below,"Please specify what you would like cleared
+ up or ask your question about KGMU, and I will be happy to help!",2026-12-15T15:50:45.014Z,true,2026-12-15T15:27:49.370Z,en,0,general,factual,direct_answer,,simple,true,session_23537,true,19,4,108,21,15,21,Tuesday,false,false,false,,,,,,,,,false,
 qa_7dfdf1e382ea4e67954d9d504f435823,,Kl doctors milenge ye dono,"To confirm if the doctors are available tomorrow, please let me know what day of the week tomorrow is (or the specific date). 
 
 Here are the regular OPD schedules for these departments:
 - **Neurosurgery OPD:** Monday to Friday (Room 322, Third Floor)
 - **Plastic Surgery OPD:** Monday, Wednesday, and Friday (Rooms 320 and 321, Third Floor)
 
-If tomorrow falls on one of these scheduled days, the doctors are available. However, please also check the [KGMU Holiday Calendar](https://kgmu.org/guidelines.php) to ensure tomorrow is not a gazetted holiday, as OPD services remain closed on public holidays.",2026-12-15T07:48:36.822Z,true,2026-12-15T07:47:24.555Z,en,0,general,factual,referral,,moderate,true,session_23541,true,26,5,602,93,7,13,Tuesday,false,true,true,,,,,,,,,false,
+If tomorrow falls on one of these scheduled days, the doctors are available. However, please also check the [KGMU Holiday Calendar](https://kgmu.org/guidelines.php) to ensure tomorrow is not a gazetted holiday, as OPD services remain closed on public holidays.",2026-12-15T07:48:36.822Z,true,2026-12-15T07:47:24.555Z,en,0,general,factual,referral,,moderate,true,session_23546,true,26,5,602,93,7,13,Tuesday,false,true,true,,,,,,,,,false,
 qa_8118bf961582463b853f572bcc19d968,,Appointment,"To book an OPD appointment at King George's Medical University (KGMU):
 
 - **Online Booking:** Mandatory online registration can be done via the [Online Registration System (ORS)](https://ors.gov.in) or health care apps. Select Uttar Pradesh, choose KGMU, pick your department and date, fill in patient details, pay the ₹50 OPD slip fee, and download your slip.
@@ -299896,7 +299969,7 @@ qa_8118bf961582463b853f572bcc19d968,,Appointment,"To book an OPD appointment at 
 - **Helpline Numbers:** You can call **0522-2258880** or **0522-3539333** for assistance.
 - **Walk-in:** Visit the registration counter with your Aadhaar number and an active mobile number to verify via OTP and collect your physical token. 
 
-*Note:* Pre-booking is strongly recommended, and ticket counters close at 1:00 PM sharp. Out-of-city patients should bring a valid referral for their specific department.",2026-12-15T02:24:37.485Z,true,2026-12-15T02:23:52.551Z,en,0,appointment,factual,referral,,simple,true,session_23549,false,11,1,866,127,2,7,Tuesday,false,true,true,,,,,,,,,false,
+*Note:* Pre-booking is strongly recommended, and ticket counters close at 1:00 PM sharp. Out-of-city patients should bring a valid referral for their specific department.",2026-12-15T02:24:37.485Z,true,2026-12-15T02:23:52.551Z,en,0,appointment,factual,referral,,simple,true,session_23556,false,11,1,866,127,2,7,Tuesday,false,true,true,,,,,,,,,false,
 qa_8823e167511643fcac96228b78622175,,Online appointment,"To book an online OPD appointment at King George's Medical University (KGMU):
 
 1. **Online Portal:** Visit the official Online Registration System (ORS) website at [ors.gov.in](https://ors.gov.in).
@@ -299912,20 +299985,42 @@ qa_88b2ab6512d74267960e528b754dd5b4,,Mujhe vaha ke baccho vale doctoro ka number
 - **PRO Offices & Important Contact Numbers:** [kgmu.org/imp_numbers.php](https://kgmu.org/imp_numbers.php)
 - **General Helpline:** 0522-2258880 or 0522-3539333
 
-*Note: If you are looking for medical advice or consultations, please consult a doctor at the KGMU OPD.*",2026-12-15T11:03:47.048Z,true,2026-12-15T11:03:00.693Z,en,0,contact,factual,safety_redirect,,moderate,true,session_23550,false,51,9,629,64,11,16,Tuesday,false,true,true,,,,,,,,,false,
+*Note: If you are looking for medical advice or consultations, please consult a doctor at the KGMU OPD.*",2026-12-15T11:03:47.048Z,true,2026-12-15T11:03:00.693Z,en,0,contact,factual,safety_redirect,,moderate,true,session_23557,false,51,9,629,64,11,16,Tuesday,false,true,true,,,,,,,,,false,
+qa_8b879b632e2f477c9132442bd874404a,,How can i send a mail to digilocker cell of kgmu,"For email inquiries or correspondence regarding DigiLocker services at King George's Medical University (KGMU), you can reach out through the general university helpline or administrative contacts. 
+
+- **Main Help Line / Support:** 0522-2258880
+- **Registrar Office:** 0522-2253171
+- **Main Website:** [www.kgmu.org](https://www.kgmu.org)
+
+For specific digital document or DigiLocker-related coordination, it is recommended to contact the Registrar Office or check the official student portal guidelines.",2026-12-15T14:55:08.681Z,true,2026-12-15T14:54:40.184Z,en,0,general,procedural,referral,,moderate,true,session_23543,true,48,11,504,63,14,20,Tuesday,false,true,true,,,,,,,,,false,
+qa_8c9015eacbe447eeb797fdbd7573012b,,Hi good evening please share me academic Programm for mbbs 2025 batch 2025-26 and 2026-27,"For information regarding the MBBS academic program and curriculum, please visit the official KGMU Admissions and Curriculum pages:
+
+- Admissions: [KGMU Courses & Admission](https://www.kgmu.org/courses_admission.php)
+- NAAC & Curriculum details: [KGMU NAAC & PG Curriculum](https://kgmu.org/naac.php)",2026-12-15T14:39:51.963Z,true,2026-12-15T14:37:58.894Z,en,0,courses,factual,referral,,complex,true,session_23558,false,89,15,301,34,14,20,Tuesday,false,true,true,,,,,,,,,false,
 qa_8da69af400184884851430e2ccd90310,,Saturday,"On Saturdays, KGMU OPD timings are from **9:00 AM to 12:00 PM**, and the ticket counter closes at 1:00 PM. 
 
 Please note that general university holidays and Sundays have no OPD or regular classes, though emergency services operate 24/7. 
 
-*Disclaimer: I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.*",2026-12-15T04:37:19.918Z,true,2026-12-15T04:36:24.651Z,en,0,general,factual,safety_redirect,,simple,true,session_23551,false,8,1,430,70,4,10,Tuesday,false,false,false,,,,,,,,,false,
+*Disclaimer: I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.*",2026-12-15T04:37:19.918Z,true,2026-12-15T04:36:24.651Z,en,0,general,factual,safety_redirect,,simple,true,session_23559,false,8,1,430,70,4,10,Tuesday,false,false,false,,,,,,,,,false,
+qa_8e7486e198a345ca8694e77ee7063a32,,Is there any Holiday tomorrow in the hospital 16.12.26,"No, December 16, 2026, is not a General (Gazetted) Holiday for the hospital. It is listed as a Restricted (Optional) Holiday for ""Khwaja Moinuddin Chishti Urs (*)"". 
+
+Please note that on Restricted Holidays, hospital OPD and emergency services remain open normally; only staff members who have formally selected this holiday receive the day off. Emergency services at KGMU operate 24/7.",2026-12-15T16:46:24.418Z,true,2026-12-15T16:45:32.426Z,en,0,general,yes_no,direct_answer,,moderate,true,session_23539,true,54,9,386,60,16,22,Tuesday,false,false,false,,,,,,,,,false,
 qa_9116c02d6ac04770b03a385fb3e36709,,Mere anal se thodi uper gant ya funsi jesa ho raha h to uska ilaz kis opd se hoga,"I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.
 
 For symptoms in that area, you should consult the **General Surgery** department or the **General Surgery OPD**. 
 
-To visit the OPD, online pre-booking via [ors.gov.in](https://ors.gov.in) is strongly recommended, and the OPD slip fee is ₹50. You can enter through **Gate 2 (Main Hospital/OPD)** off Shah Mina Road.",2026-12-15T06:32:45.814Z,true,2026-12-15T06:30:28.370Z,en,0,opd,factual,safety_redirect,,complex,true,session_23535,true,81,19,493,77,6,12,Tuesday,false,true,false,,,,,,,,,false,
+To visit the OPD, online pre-booking via [ors.gov.in](https://ors.gov.in) is strongly recommended, and the OPD slip fee is ₹50. You can enter through **Gate 2 (Main Hospital/OPD)** off Shah Mina Road.",2026-12-15T06:32:45.814Z,true,2026-12-15T06:30:28.370Z,en,0,opd,factual,safety_redirect,,complex,true,session_23536,true,81,19,493,77,6,12,Tuesday,false,true,false,,,,,,,,,false,
 qa_955c754a9b954c43a3053c7440339656,,Foundation Day when will celebrate,"King George's Medical University (KGMU) was founded in 1905. 
 
 For the official schedule of events regarding Foundation Day celebrations or university anniversaries, please check the [KGMU Event Gallery](https://www.kgmu.org/event_gallery.php) or the [KGMU Notice Board](https://kgmu.org/kgmu_notice_board.php).",2026-12-15T04:00:49.223Z,true,2026-12-04T15:29:30.439Z,en,0,general,temporal,referral,,moderate,true,session_23117,true,34,5,311,33,4,9,Tuesday,false,true,false,,,,,,,,,false,
+qa_9f86e6fbf4ec4b25b355e2af314115ae,,23 ko kya opd  khula rahay ga king jorge medical college,"King George's Medical University (KGMU) OPD timings and holiday rules are as follows:
+
+* **Regular Timings:** OPD operates Monday to Friday from 9:00 AM to 1:00 PM, and Saturday from 9:00 AM to 12:00 PM (closed on Sundays). 
+* **Holidays:** On general (gazetted) holidays, OPD and elective OT services remain closed, while emergency services operate 24/7. On restricted holidays, OPD and emergency services remain open.
+
+If you are referring to a specific date (such as 23 December 2026, which is Chaudhary Charan Singh Birthday and listed as a restricted holiday), please note that restricted holidays only apply to staff who have specifically chosen them and been approved, so general hospital services and OPD normally remain functional or follow official holiday notifications issued by the university. 
+
+Online registration via [ORS](https://ors.gov.in) is mandatory for OPD visits. For any urgent assistance, you can contact the KGMU helpline at 0522-2258880 or 0522-3539333.",2026-12-15T13:17:21.849Z,true,2026-12-15T13:16:34.352Z,en,0,opd,factual,direct_answer,,moderate,true,session_23560,false,56,11,981,148,13,18,Tuesday,false,true,true,,,,,,,,,false,
 qa_a0e620bf8ac5414583808c3a52dd1f03,,dermatologist opd timing in kgmu,"Dermatology OPD consultations take place in the Dermatology Department (Rooms 303 and 304 on the Third Floor) on **Tuesdays, Wednesdays, and Saturdays**.
 
 Please note general KGMU OPD timings:
@@ -299943,22 +300038,32 @@ You can book a new OPD appointment through the following methods:
 - **By SMS:** Send `APPOINTMENT <Patient Name>` to **8887019134**.
 - **Phone Inquiry / Helpdesk:** You can contact the KGMU helpline at **0522-2258880** or **0522-3539333** for guidance on rescheduling or follow-up procedures. 
 
-Please remember to carry your previous OPD slip or registration details when you visit.",2026-12-15T08:28:12.739Z,true,2026-12-15T08:26:19.430Z,en,0,appointment,temporal,safety_redirect,,complex,true,session_23552,false,127,27,934,145,8,13,Tuesday,false,true,true,,,,,,,,,false,
+Please remember to carry your previous OPD slip or registration details when you visit.",2026-12-15T08:28:12.739Z,true,2026-12-15T08:26:19.430Z,en,0,appointment,temporal,safety_redirect,,complex,true,session_23561,false,127,27,934,145,8,13,Tuesday,false,true,true,,,,,,,,,false,
 qa_a6e1d5079b8e42deab693ded2506f5fe,,Born in KGMU,"Even if the birth took place at King George's Medical University (KGMU), the registration of births and the issuance of official original birth certificates are handled by the local municipal corporation (such as the Lucknow Municipal Corporation) through their civil registration system. 
 
-You can generally apply for or download the birth certificate online through the official [Civil Registration System (CRS) portal](https://crsorgi.gov.in) or the local municipal authority website where the birth was registered. For further assistance or inquiries regarding hospital records, you may contact the KGMU PRO Office at 9415007710 or the main helpline at 0522-2258880.",2026-12-15T07:00:44.325Z,true,2026-12-15T06:58:54.707Z,en,0,general,factual,direct_answer,,simple,true,session_23537,true,12,3,670,95,7,12,Tuesday,false,true,false,,,,,,,,,false,
+You can generally apply for or download the birth certificate online through the official [Civil Registration System (CRS) portal](https://crsorgi.gov.in) or the local municipal authority website where the birth was registered. For further assistance or inquiries regarding hospital records, you may contact the KGMU PRO Office at 9415007710 or the main helpline at 0522-2258880.",2026-12-15T07:00:44.325Z,true,2026-12-15T06:58:54.707Z,en,0,general,factual,direct_answer,,simple,true,session_23540,true,12,3,670,95,7,12,Tuesday,false,true,false,,,,,,,,,false,
+qa_ad34ad5c24ae44e1baa00f9004f877ec,,I recently submit my abc I’d form to kgmu how many time I m able to download my degree through digilocker,"You can download your degree through DigiLocker once King George's Medical University (KGMU) successfully processes your Academic Bank of Credits (ABC) ID, verifies your academic records, and pushes your digital degree to the DigiLocker repository. 
+
+While the exact processing time depends on the university's internal verification schedule and batch updates, it typically becomes available after your final examination results are declared and degree data is synced with the Digilocker/NDEL platform. 
+
+For specific updates regarding your degree status, you can contact the KGMU Registrar Office at 0522-2253171 or visit the official website at [www.kgmu.org](https://www.kgmu.org).",2026-12-15T14:28:39.542Z,true,2026-12-15T14:27:33.110Z,en,0,courses,factual,referral,,complex,true,session_23562,false,105,21,684,93,14,19,Tuesday,false,true,false,,,,,,,,,false,
+qa_b09ece71f93b4e318d5a84da8217db81,,24 /12/26 ko kya OPD open rahay ga,"24 दिसंबर 2026 (24 Dec 2026) को KGMU में सामान्य OPD खुली रहेगी, क्योंकि यह दिन KGMU की छुट्टी सूची में एक प्रतिबंधित (ऐच्छिक) अवकाश के रूप में सूचीबद्ध है। 
+
+प्रतिबंधित अवकाश के नियमों के अनुसार, OPD और आपातकालीन सेवाएं (Emergency Services) सामान्य रूप से चालू रहती हैं। केवल वे कर्मचारी या शिक्षक छुट्टी पर रहते हैं जो इस विशिष्ट वैकल्पिक अवकाश का चयन करते हैं।",2026-12-15T13:18:52.019Z,true,2026-12-15T13:16:34.352Z,en,0,opd,factual,direct_answer,,moderate,true,session_23560,true,34,8,363,66,13,18,Tuesday,false,false,false,,,,,,,,,false,
 qa_b1273a0fdd2d4b4c95d524bc0a58d77d,,Rct ho skti h same day of visit bhi ?,"Whether your root canal treatment (RCT) can be done on the same day of your visit depends on the current assessment by the doctor, the availability of slots in the department, and the specific stage of your treatment. 
 
 When you visit the Dental OPD:
 1. Consult the doctor or attending resident with your previous slip.
 2. They will examine your tooth and let you know if the procedure can be performed on the same day or if a new appointment/next sitting needs to be scheduled.
 
-Please ensure you arrive early, as the OPD registration counter and token system close by 1:00 PM.",2026-12-15T08:35:09.136Z,true,2026-12-15T08:26:19.430Z,en,0,general,factual,direct_answer,,moderate,true,session_23552,true,37,10,578,102,8,14,Tuesday,false,false,true,,,,,,,,,false,
+Please ensure you arrive early, as the OPD registration counter and token system close by 1:00 PM.",2026-12-15T08:35:09.136Z,true,2026-12-15T08:26:19.430Z,en,0,general,factual,direct_answer,,moderate,true,session_23561,true,37,10,578,102,8,14,Tuesday,false,false,true,,,,,,,,,false,
 qa_b443b1d95fff44a88e7999e985736652,,Doctor se contact nhi ho skta ??,"Direct phone contact with individual doctors in the OPD is generally not available due to their busy patient schedules and clinical duties. 
 
 To connect or get guidance regarding your missed appointment and treatment:
 - **Visit the KGMU Dental OPD:** The best approach is to visit the relevant dental department during OPD working hours (Monday to Friday, 9:00 AM to 1:00 PM; Saturday, 9:00 AM to 12:00 PM) with your previous slip or registration details and speak directly with the staff or doctor at the department.
-- **Helpline Numbers:** You can call the KGMU helpdesks at **0522-2258880** or **0522-3539333** for assistance on how to proceed with follow-up appointments.",2026-12-15T08:32:41.265Z,true,2026-12-15T08:26:19.430Z,en,0,contact,factual,direct_answer,,moderate,true,session_23552,true,32,7,675,107,8,14,Tuesday,false,false,true,,,,,,,,,false,
+- **Helpline Numbers:** You can call the KGMU helpdesks at **0522-2258880** or **0522-3539333** for assistance on how to proceed with follow-up appointments.",2026-12-15T08:32:41.265Z,true,2026-12-15T08:26:19.430Z,en,0,contact,factual,direct_answer,,moderate,true,session_23561,true,32,7,675,107,8,14,Tuesday,false,false,true,,,,,,,,,false,
+qa_b47015eafc1349ba8ef4c122517b3a59,,Is it offers b pharma,"For information regarding courses and admissions at King George's Medical University (KGMU), please visit the official [KGMU Admissions page](https://www.kg
+mu.org/courses_admission.php).",2026-12-15T16:10:11.329Z,true,2026-12-15T16:09:41.300Z,en,0,departments,yes_no,referral,Pharmacology,moderate,true,session_23563,false,21,5,187,20,16,21,Tuesday,false,true,false,,,,,,,,,false,
 qa_b4dbaed1ce384afd94b72c832fefff22,,Appointment,"To book an OPD appointment at King George's Medical University (KGMU), online registration is mandatory. Here are the available booking methods:
 
 *   **Online via ORS:** Visit [ors.gov.in](https://ors.gov.in), select Uttar Pradesh, choose KGMU, pick the department, date, and time, enter patient details, and pay the ₹50 OPD slip fee.
@@ -299970,12 +300075,23 @@ qa_b4dbaed1ce384afd94b72c832fefff22,,Appointment,"To book an OPD appointment at 
 *   The ticket counter closes at 1:00 PM sharp.
 *   Patients from outside Lucknow must bring a valid referral for the specific department.
 
-*Disclaimer: I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.*",2026-12-15T04:36:49.021Z,true,2026-12-15T04:36:24.651Z,en,0,appointment,factual,safety_redirect,,simple,true,session_23551,true,11,1,1042,161,4,10,Tuesday,false,true,true,,,,,,,,,false,
+*Disclaimer: I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.*",2026-12-15T04:36:49.021Z,true,2026-12-15T04:36:24.651Z,en,0,appointment,factual,safety_redirect,,simple,true,session_23559,true,11,1,1042,161,4,10,Tuesday,false,true,true,,,,,,,,,false,
+qa_b813990719d04e0b929edad2ef042f25,,Paediatric dentistry,"Here are the faculty members in the Department of Paediatric and Preventive Dentistry at KGMU:
+
+- **Dr. Rajeev Kumar Singh** (BDS, MDS) — HOD
+- **Dr. Afroz Alam Ansari** (BDS, MDS) — Professor
+- **Dr. Richa Khanna** (BDS, MDS) — Professor
+
+*Note: Specific daily duty rosters and individual doctor availability in the OPD can vary. For real-time confirmation of which doctor is seeing patients on a given day, please check the OPD schedule at the department or contact the KGMU helpdesk.*",2026-12-15T16:48:35.083Z,true,2026-12-15T16:45:32.426Z,en,0,general,factual,direct_answer,,simple,true,session_23539,true,20,2,487,81,16,22,Tuesday,false,false,true,,,,,,,,,false,
+qa_bcaa125bdaeb450daaa82bfd6c8ff003,,I want to confirm whether dental department is open tomorrow or not?,"Yes, the dental department will be open tomorrow. 
+
+December 16, 2026, is a Restricted (Optional) Holiday (""Khwaja Moinuddin Chishti Urs""), which means hospital OPD and emergency services—including the dental department—
+remain open normally. Emergency services and routine OPD operations are fully functional, and only staff who have specifically opted for the restricted holiday are off.",2026-12-15T16:47:16.928Z,true,2026-12-15T16:45:32.426Z,en,0,departments,factual,direct_answer,,moderate,true,session_23539,true,68,12,389,55,16,22,Tuesday,false,false,false,,,,,,,,,false,
 qa_bcfd7682d1074726b35457d7aace96dc,,Ortho opd sah waliullah dr kab aayenge chutti pr gayewhai,"I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.
 
 Regarding your query about Dr. Shah Waliullah's availability in the Orthopedic Surgery department, specific daily attendance or leave schedules for individual faculty members are managed dynamically by the department. You can contact the Orthopedic Surgery department directly or call the KGMU helpline at 0522-2258880 to check if he is currently seeing patients in the OPD. 
 
-For department details and contact information, please visit the [Orthopedic Surgery Department](https://www.kgmu.org/department_details.php?dept_id=22&dept_type=2) page.",2026-12-15T05:21:57.210Z,true,2026-12-15T05:21:13.216Z,en,0,opd,temporal,safety_redirect,,moderate,true,session_23547,true,57,10,725,98,5,10,Tuesday,false,true,false,,,,,,,,,false,
+For department details and contact information, please visit the [Orthopedic Surgery Department](https://www.kgmu.org/department_details.php?dept_id=22&dept_type=2) page.",2026-12-15T05:21:57.210Z,true,2026-12-15T05:21:13.216Z,en,0,opd,temporal,safety_redirect,,moderate,true,session_23554,true,57,10,725,98,5,10,Tuesday,false,true,false,,,,,,,,,false,
 qa_bf52e9cb1f634d06949d57fabd2b1e55,,Dr.SURESH CHANDRA KA APPOINTMENT  KAISE MILEGA,"To book an appointment with Dr. Suresh Chand (Asst Prof, Paediatric Orthopaedics), you can use any of the following official methods at King George's Medical University (KGMU):
 
 1. **Online via ORS Portal:** Visit [ors.gov.in](https://ors.gov.in), select Uttar Pradesh, choose KGMU, select the relevant Paediatric Orthopedics department/date, enter patient details, pay the ₹50 OPD slip fee, and download your appointment slip.
@@ -299983,7 +300099,7 @@ qa_bf52e9cb1f634d06949d57fabd2b1e55,,Dr.SURESH CHANDRA KA APPOINTMENT  KAISE MIL
 3. **Via SMS:** Send an SMS in the format `APPOINTMENT <Patient Name>` to **8887019134**.
 4. **Walk-in Registration:** Visit the KGMU OPD registration counter with your Aadhaar card and active mobile number to complete biometric/OTP verification, pay the ₹50 fee, and collect your physical token/OPD slip.
 
-*Note:* Pre-booking is strongly recommended to avoid long wait times. Outside-city patients should bring a valid referral slip for the specific department if required, and registration counters close at 1:00 PM sharp.",2026-12-15T05:08:30.415Z,true,2026-12-15T05:07:34.799Z,en,0,appointment,procedural,referral,,moderate,true,session_23553,false,46,6,1103,161,5,10,Tuesday,false,true,true,,,,,,,,,false,
+*Note:* Pre-booking is strongly recommended to avoid long wait times. Outside-city patients should bring a valid referral slip for the specific department if required, and registration counters close at 1:00 PM sharp.",2026-12-15T05:08:30.415Z,true,2026-12-15T05:07:34.799Z,en,0,appointment,procedural,referral,,moderate,true,session_23564,false,46,6,1103,161,5,10,Tuesday,false,true,true,,,,,,,,,false,
 qa_bf9f9464cc2d4fe5b3fadde9580247e1,,Maine Bareilly se hu mujhe kl neurosurgeon and plastic surgeons ko dikhana hai am a new patient,"To consult a Neurosurgeon and a Plastic Surgeon at King George's Medical University (KGMU) as a new patient from outside Lucknow, please follow these guidelines:
 
 ### 1. Mandatory Referral Requirement
@@ -300000,7 +300116,7 @@ Online registration is mandatory before your visit.
 * **Plastic Surgery OPD:** Located on the **Third Floor** (Rooms 320 and 321), open Monday, Wednesday, and Friday.
 * **Gate Entry:** Use **Gate 2** (Main Hospital/OPD Gate) on Shah Mina Road for general hospital and OPD access.
 
-*Note: I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.*",2026-12-15T07:50:23.722Z,true,2026-12-15T07:49:39.958Z,en,0,general,factual,safety_redirect,,complex,true,session_23536,true,95,17,1318,202,7,13,Tuesday,false,true,true,,,,,,,,,false,
+*Note: I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.*",2026-12-15T07:50:23.722Z,true,2026-12-15T07:49:39.958Z,en,0,general,factual,safety_redirect,,complex,true,session_23538,true,95,17,1318,202,7,13,Tuesday,false,true,true,,,,,,,,,false,
 qa_c190ffb6ccc34cc39c44851edc495be9,,OPD mein kaun se doctor kist kis din baithte Hain,"KGMU mein OPD ke din aur room ki jaankari ke liye aap [KGMU Departments](https://www.kgmu.org/department.php) page par jaakar apne vishesh vibhaag (department) ke schedule ko dekh sakte hain. 
 
 Aapko kis vibhaag (department) ya bimari ke liye doctor ka samay chahiye, kripya woh batayein taaki aapko sahi room aur din ki jaankari di ja sake.",2026-12-15T08:49:51.776Z,true,2026-11-01T14:44:03.737Z,en,0,opd,entity,direct_answer,,moderate,true,session_21532,true,49,10,341,53,8,14,Tuesday,false,true,false,,,,,,,,,false,
@@ -300008,26 +300124,35 @@ qa_c5375bd9011249e38434cfc794b81f87,,Dr jhalak  kl milegi yaa nhi wo Gp h shyd m
 
 Whether a specific doctor is available on a given day can vary due to surgeries, meetings, or rotation duties. To check if Dr. Jhalak is available tomorrow, you can:
 - Visit the relevant department reception in the Dental OPD to check the daily duty roster.
-- Contact the KGMU helpline at **0522-2258880** or **0522-3539333** for assistance.",2026-12-15T09:02:05.987Z,true,2026-12-15T08:26:19.430Z,en,0,general,temporal,direct_answer,,complex,true,session_23552,true,66,16,468,81,9,14,Tuesday,false,false,true,,,,,,,,,false,
+- Contact the KGMU helpline at **0522-2258880** or **0522-3539333** for assistance.",2026-12-15T09:02:05.987Z,true,2026-12-15T08:26:19.430Z,en,0,general,temporal,direct_answer,,complex,true,session_23561,true,66,16,468,81,9,14,Tuesday,false,false,true,,,,,,,,,false,
 qa_c6518421ef944a219a1e6b62e61c5d73,,Mere papa ki heart report sab normal hai phir bhi sine me dard hai,"I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.
 
-Chest pain should always be evaluated promptly by a qualified physician or cardiologist, even if routine reports (such as an ECG) appear normal, as further clinical assessment may be necessary. You can book an appointment at the Department of Cardiology (LARI Cardiology) at King George's Medical University via [ORS](https://ors.gov.in) or visit the KGMU Emergency/OPD for immediate professional guidance.",2026-12-15T05:39:33.719Z,true,2026-12-15T05:38:53.937Z,en,0,general,factual,safety_redirect,Cardiology,complex,true,session_23554,false,66,14,584,88,5,11,Tuesday,false,true,false,,,,,,,,,false,
-qa_c65d18701f5749baae66af60ee5205d0,,Dr a prdhan ki opd kb kb hoti h,"Sorry, please ask an appropriate question related to KGMU.",2026-12-15T07:59:26.531Z,true,2026-12-15T07:58:48.412Z,en,0,opd,factual,direct_answer,,moderate,true,session_23534,true,31,9,58,9,7,13,Tuesday,false,false,false,,,,,,,,,false,
+Chest pain should always be evaluated promptly by a qualified physician or cardiologist, even if routine reports (such as an ECG) appear normal, as further clinical assessment may be necessary. You can book an appointment at the Department of Cardiology (LARI Cardiology) at King George's Medical University via [ORS](https://ors.gov.in) or visit the KGMU Emergency/OPD for immediate professional guidance.",2026-12-15T05:39:33.719Z,true,2026-12-15T05:38:53.937Z,en,0,general,factual,safety_redirect,Cardiology,complex,true,session_23565,false,66,14,584,88,5,11,Tuesday,false,true,false,,,,,,,,,false,
+qa_c65d18701f5749baae66af60ee5205d0,,Dr a prdhan ki opd kb kb hoti h,"Sorry, please ask an appropriate question related to KGMU.",2026-12-15T07:59:26.531Z,true,2026-12-15T07:58:48.412Z,en,0,opd,factual,direct_answer,,moderate,true,session_23535,true,31,9,58,9,7,13,Tuesday,false,false,false,,,,,,,,,false,
 qa_c84aba806acd4c8a9c5cd4eb14ce321e,,CPR + aed course,"For CPR and AED training at KGMU, you can reach out to the **Center for Advanced Skills Development**, which offers specialized training courses such as ATLS and emergency skills. 
 
 You can find more details on the official [KGMU Center for Advanced Skills Development page](https://kgmu.org/atls.php). Additionally, departments like Anaesthesiology and Critical Care regularly coordinate life-support training (BLS and ACLS). 
 
-For specific inquiries regarding course schedules, enrollment, and fees, please contact the KGMU Help Line at **0522-2258880**.",2026-12-15T04:06:39.847Z,true,2026-12-15T04:06:11.449Z,en,0,courses,factual,direct_answer,,simple,true,session_23555,false,16,4,556,75,4,9,Tuesday,false,true,false,,,,,,,,,false,
+For specific inquiries regarding course schedules, enrollment, and fees, please contact the KGMU Help Line at **0522-2258880**.",2026-12-15T04:06:39.847Z,true,2026-12-15T04:06:11.449Z,en,0,courses,factual,direct_answer,,simple,true,session_23566,false,16,4,556,75,4,9,Tuesday,false,true,false,,,,,,,,,false,
 qa_ca341100b66e4502aebe627cee316946,,BDS details,"For BDS (Bachelor of Dental Surgery) course details, admissions, and syllabus information, please visit the official KGMU Courses & Admission page:
 
-[KGMU Courses & Admission](https://www.kgmu.org/courses_admission.php)",2026-12-15T05:34:01.870Z,true,2026-12-15T05:33:37.801Z,en,0,general,factual,referral,,simple,true,session_23556,false,11,2,219,25,5,11,Tuesday,false,true,false,,,,,,,,,false,
-qa_cd520f8f6c2d49f8992776f189e10ae0,,Stipend for DM courses,"Sorry, please ask an appropriate question related to KGMU.",2026-12-15T07:42:46.966Z,true,2026-12-15T07:42:24.766Z,en,0,fees,factual,direct_answer,,simple,true,session_23557,false,22,4,58,9,7,13,Tuesday,false,false,false,,,,,,,,,false,
+[KGMU Courses & Admission](https://www.kgmu.org/courses_admission.php)",2026-12-15T05:34:01.870Z,true,2026-12-15T05:33:37.801Z,en,0,general,factual,referral,,simple,true,session_23567,false,11,2,219,25,5,11,Tuesday,false,true,false,,,,,,,,,false,
+qa_cd520f8f6c2d49f8992776f189e10ae0,,Stipend for DM courses,"Sorry, please ask an appropriate question related to KGMU.",2026-12-15T07:42:46.966Z,true,2026-12-15T07:42:24.766Z,en,0,fees,factual,direct_answer,,simple,true,session_23568,false,22,4,58,9,7,13,Tuesday,false,false,false,,,,,,,,,false,
+qa_cd7ab55b18e24d9b9663e3dc9d6a82bc,,24/12/26 ko kya khula rahay ga opd,"24 दिसंबर 2026 को KGMU में **OPD (बाह्य रोगी विभाग) और आपातकालीन सेवाएं (Emergency Services)** दोनों खुली रहेंगी। 
+
+चूँकि यह दिन KGMU की अवकाश सूची में केवल एक प्रतिबंधित (ऐच्छिक) अवकाश (Christmas Eve) के रूप में शामिल है, इसलिए सामान्य OPD बंद नहीं होती और सुचारू रूप से कार्य करती है। आपातकालीन सेवाएं हमेशा की तरह 24/7 खुली रहेंगी।",2026-12-15T13:23:09.921Z,true,2026-12-15T13:16:34.352Z,en,0,opd,factual,direct_answer,,moderate,true,session_23560,true,34,7,334,59,13,18,Tuesday,false,false,false,,,,,,,,,false,
 qa_d3430a3adcc84b4ea18a173541b82b44,,When I get my lab reports,"You can check your laboratory reports and examination results online through the official KGMU examination results portal: [KGMU Examination Results](https://kgmu.org/kgmu_result/examination_result.php). 
 
 For patient lab reports or hospital investigations, you can typically collect physical copies from the respective testing counter or laboratory (such as Badi Pathology) within the hospital premises as advised by your attending doctor during your OPD visit.",2026-12-15T09:25:10.431Z,true,2026-09-07T20:00:22.595Z,en,0,general,temporal,referral,,moderate,true,session_18442,true,25,6,462,58,9,14,Tuesday,false,true,false,,,,,,,,,false,
 qa_d3ee479d51f8492a89fc05ad19861b96,,Rct pulpectomy hua thha dobara Masala bharwana hai,"I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.
 
-For dental treatments and fillings (RCT/pulpectomy follow-up), you can visit the KGMU Dental Faculty departments (such as Conservative Dentistry & Endodontics) through the Outpatient Department (OPD). Please remember that online registration via [ORS](https://ors.gov.in) is mandatory for your OPD appointment.",2026-12-15T03:29:32.896Z,true,2026-12-15T03:27:06.754Z,en,0,general,factual,safety_redirect,,moderate,true,session_23558,false,50,8,488,69,3,8,Tuesday,false,true,false,,,,,,,,,false,
+For dental treatments and fillings (RCT/pulpectomy follow-up), you can visit the KGMU Dental Faculty departments (such as Conservative Dentistry & Endodontics) through the Outpatient Department (OPD). Please remember that online registration via [ORS](https://ors.gov.in) is mandatory for your OPD appointment.",2026-12-15T03:29:32.896Z,true,2026-12-15T03:27:06.754Z,en,0,general,factual,safety_redirect,,moderate,true,session_23569,false,50,8,488,69,3,8,Tuesday,false,true,false,,,,,,,,,false,
+qa_daad0faf499f47429694043be4d0dc2e,,Acedamic calemder 2026 is not in website,"If you are looking for exam schedules or notices for 2026, you can check the official [
+KGMU Exam Scheme Page](https://kgmu.org/exam_scheme.php) or the [KGMU Notice Board](https://kgmu.org/kgmu_notice_board.php). 
+
+For recent exam notifications, you may refer to the [KGMU Examination Notices](https://www.kgmu.org/upload_file/user_download/a7bbaca5a97dce9ec35f38cd980b78a3.pdf) regarding the Final Examination Scheme-2027. 
+
+For admission-related inquiries, please visit the [KGMU Admissions Page](https://www.kgmu.org/courses_admission.php).",2026-12-15T14:46:46.557Z,true,2026-12-15T14:40:56.279Z,en,0,contact,factual,referral,,moderate,true,session_23570,false,40,7,543,52,14,20,Tuesday,false,true,false,,,,,,,,,false,
 qa_e0a9cc25f4b2472db2ec8bd5a76f9526,,Mujhe appointment Lena Hai cardiologist me,"To book an OPD appointment with a Cardiologist at KGMU (Lari Cardiology), online pre-booking is strongly recommended. 
 
 Here are the available booking methods:
@@ -300049,7 +300174,7 @@ Here are the available booking methods:
    - Visit the KGMU OPD counters with your Aadhaar card and active mobile number. 
    - Note: Pre-booking is strongly advised to avoid long wait times, and the ticket/parchi counter closes sharply at 1:00 PM. Outside-city patients should bring a valid referral for the specific department.
 
-*Disclaimer: I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.*",2026-12-15T08:31:24.420Z,true,2026-12-15T08:30:44.657Z,en,0,appointment,factual,safety_redirect,Cardiology,moderate,true,session_23559,false,42,6,1316,202,8,14,Tuesday,false,true,true,,,,,,,,,false,
+*Disclaimer: I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.*",2026-12-15T08:31:24.420Z,true,2026-12-15T08:30:44.657Z,en,0,appointment,factual,safety_redirect,Cardiology,moderate,true,session_23571,false,42,6,1316,202,8,14,Tuesday,false,true,true,,,,,,,,,false,
 qa_e104b4ffab9345e785cda11f3ce75fa5,,Netra Vibhag,"KGMU ke **Ophthalmology (Netra Vibhag)** ke doctors aur unke OPD ke dinon ki jaankari ke liye aap [Ophthalmology Department Page](https://www.kgmu.org/department_details.php?dept_id=21&dept_type=2) par dekh sakte hain. 
 
 Aapko online OPD registration ke liye [ORS Website](https://ors.gov.in) par jaana hoga. OPD ka samay subah 9:00 AM se dopahar 1:00 PM tak hai (somvaar se shukrawar) aur shanivar ko subah 9:00 AM se dopahar 12:00 PM tak hai.",2026-12-15T08:50:21.480Z,true,2026-11-01T14:44:03.737Z,en,0,departments,factual,direct_answer,,simple,true,session_21532,true,12,2,444,62,8,14,Tuesday,false,true,false,,,,,,,,,false,
@@ -300063,14 +300188,37 @@ qa_e1ca0b2bc1d146818704d9c80b5dcc94,,OPD appointment Online Link,"You can book a
 *   **Timings:** Monday to Friday (9:00 AM – 1:00 PM), Saturday (9:00 AM – 12:00 PM); closed on Sundays.
 *   **Alternative booking methods:** You can also use the ABHA/Health Care App or send an SMS (`Appointment [Patient Name]`) to **8887019134**.
 
-*I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.*",2026-12-15T10:06:09.812Z,true,2026-12-15T10:05:12.304Z,en,0,opd,factual,safety_redirect,,simple,true,session_23560,false,27,4,758,111,10,15,Tuesday,false,true,true,,,,,,,,,false,
+*I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.*",2026-12-15T10:06:09.812Z,true,2026-12-15T10:05:12.304Z,en,0,opd,factual,safety_redirect,,simple,true,session_23572,false,27,4,758,111,10,15,Tuesday,false,true,true,,,,,,,,,false,
+qa_e4b8709653ee48a38f3b86b7ffbccd95,,Is there any way to book the slot  online ?,"There is no online booking facility for the Yellow Fever vaccine at KGMU. As per the department guidelines, registration must be done in person at the Department of Community Medicine during the specified window (9:00 AM – 10:00 AM on Mondays and Thursdays).",2026-12-15T15:35:08.924Z,true,2026-12-15T15:27:49.370Z,en,0,appointment,yes_no,direct_answer,,moderate,true,session_23537,true,43,10,258,43,15,21,Tuesday,false,false,false,,,,,,,,,false,
+qa_e6627d99aa73463abd6bc797666babf7,,"BABY NECK PROBLEM FEEDING TUDE NOT DEVELOP , SURGEY  KARANA H","I am not qualified to provide medical advice or surgical recommendations. Please consult a qualified doctor immediately for an urgent evaluation of your newborn.
+
+For specialized pediatric care, please visit the **Department of Pediatrics** or the **Pediatric Surgery** department at KGMU. You can also visit the **Trauma Centre (Gate 14)** if this is an acute emergency.
+
+For information regarding department locations and contact details, you may check the official KGMU website at [www.kgmu.org](https://www.kgmu.org). Please do not share further personal or sensitive medical information in this chat.",2026-12-15T18:06:25.265Z,true,2026-12-15T17:56:05.281Z,en,0,general,factual,safety_redirect,,moderate,true,session_23549,true,61,11,605,86,18,23,Tuesday,false,true,false,,,,,,,,,false,
 qa_eb4165034ccf4c07a06180ce921a6513,,"Mere baby boy k 5 month k hai teeth nikl rahe h , jiss wjh se potty kr raha h ... Uske liye kb or kis room me kisko dikhaye","I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.
 
 You can visit the **Pediatrics OPD** on the **Fourth Floor (Rooms 402 and 403)**. 
 - **Days:** Monday to Saturday
 - **Timings:** 9:00 AM – 1:00 PM (Registration counters close at 1:00 PM sharp)
 
-Online registration via the [ORS Portal](https://ors.gov.in) is mandatory before your visit. The OPD registration fee is ₹50.",2026-12-15T04:07:47.775Z,true,2026-12-15T03:50:07.500Z,en,0,general,factual,safety_redirect,,complex,true,session_23542,true,123,30,498,80,4,9,Tuesday,false,true,true,,,,,,,,,false,
+Online registration via the [ORS Portal](https://ors.gov.in) is mandatory before your visit. The OPD registration fee is ₹50.",2026-12-15T04:07:47.775Z,true,2026-12-15T03:50:07.500Z,en,0,general,factual,safety_redirect,,complex,true,session_23547,true,123,30,498,80,4,9,Tuesday,false,true,true,,,,,,,,,false,
+qa_ec02517472aa4a4988930d7b661ffb3a,,Acedamic program not available,"Please visit the official KGMU admissions and courses page to check the availability of academic programs: [https://www.kgmu.org/courses_admission.php](https://www.kgmu.org/courses_admission.php). 
+
+If you meant something else, please provide more details so I can assist you better.",2026-12-15T14:41:42.166Z,true,2026-12-15T14:40:56.279Z,en,0,courses,factual,referral,,simple,true,session_23570,true,30,4,283,32,14,20,Tuesday,false,true,false,,,,,,,,,false,
+qa_f3f7ba66da1c439982cacff86496edb5,,Need appointment,"To book an OPD appointment at King George's Medical University (KGMU), online registration is mandatory. Here are the available booking methods:
+
+*   **Online via ORS:** Visit the [Online Registration System (ORS)](https://ors.gov.in), select Uttar Pradesh, choose KGMU, select the desired department and date, enter patient details, pay the ₹50 OPD slip fee, and download your slip.
+*   **Via ABHA / Health Care App:** Register using your mobile number and OTP, then follow the same hospital selection and booking flow.
+*   **Via SMS:** Send an SMS in the format `Appointment [Patient Name]` to **8887019134**.
+*   **Walk-in:** Visit a physical counter at KGMU with your Aadhaar number and active mobile number to complete OTP verification, receive a token, pay the ₹50 fee, and collect your OPD slip.
+
+**Important Information:**
+*   **Timings:** Monday to Friday (9:00 AM – 1:00 PM) and Saturday (9:00 AM – 12:00 PM). Closed on Sundays.
+*   The ticket/parchi counter closes sharply at 1:00 PM.
+*   Pre-booking is strongly recommended to avoid long wait times. 
+*   Patients from outside Lucknow must bring a valid referral letter for the specific department.
+
+For assistance, you can call the KGMU helpline at **0522-2258880** or **0522-3539333**.",2026-12-15T13:57:29.518Z,true,2026-12-15T13:57:07.135Z,en,0,appointment,factual,referral,,simple,true,session_23573,false,16,2,1249,192,13,19,Tuesday,false,true,true,,,,,,,,,false,
 qa_f59edc6afef64d6bb18faeb5d1513a29,,When will celebrate..in this month,"For the official schedule of any upcoming events, celebrations, or Foundation Day programs for this month, please check the [KGMU Notice Board](https://kgmu.org/kgmu_notice_board.php) or the [KGMU Event Gallery](https://www.kgmu.org/event_gallery.php).",2026-12-15T04:02:31.930Z,true,2026-12-04T15:29:30.439Z,en,0,general,temporal,referral,,moderate,true,session_23117,true,34,5,252,27,4,9,Tuesday,false,true,false,,,,,,,,,false,
 qa_f6b1f38fe8cf4ebf8690eb2f3f331b03,,How to book online oppointment,"To book an online OPD appointment at King George's Medical University (KGMU), you can use the Online Registration System (ORS) or alternative digital methods. Please note that online registration is mandatory for OPD visits, and the OPD slip fee is ₹50.
 
@@ -300088,10 +300236,10 @@ qa_f6b1f38fe8cf4ebf8690eb2f3f331b03,,How to book online oppointment,"To book an 
 * **Referral:** Patients coming from outside Lucknow must bring a valid referral letter for the specific department.
 * **Pre-booking:** Strongly recommended to avoid long wait times.
 
-*Disclaimer: I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.*",2026-12-15T06:21:12.482Z,true,2026-12-15T06:19:37.214Z,en,0,appointment,procedural,safety_redirect,,moderate,true,session_23561,false,30,5,1277,197,6,11,Tuesday,false,true,true,,,,,,,,,false,
+*Disclaimer: I'm not qualified to provide medical advice. Please consult a doctor at KGMU OPD or call the helpline. Also, please avoid sharing personal details in this chat for your safety.*",2026-12-15T06:21:12.482Z,true,2026-12-15T06:19:37.214Z,en,0,appointment,procedural,safety_redirect,,moderate,true,session_23574,false,30,5,1277,197,6,11,Tuesday,false,true,true,,,,,,,,,false,
 qa_f7464f23d4f84d209d2784c6b19cd40d,,आज मेडिसिन विभाग में कौन डॉक्टर बैठेंगे,"मेडिसिन विभाग में कौन से डॉक्टर बैठेंगे (ओपीडी ड्यूटी रोस्टर), इसकी जानकारी के लिए कृपया सीधे मेडिसिन विभाग से संपर्क करें या केजीएमयू की आधिकारिक वेबसाइट [www.kgmu.org](https://www.kgmu.org) पर जाएं। 
 
-आप केजीएमयू के मुख्य हेल्पडेस्क नंबर **0522-2258880** या **0522-3539333** पर भी कॉल करके आज की ओपीडी ड्यूटी के बारे में जानकारी प्राप्त कर सकते हैं।",2026-12-15T02:50:30.416Z,true,2026-12-15T02:43:45.266Z,hi,1,general,factual,direct_answer,,moderate,true,session_23562,false,39,7,351,54,2,8,Tuesday,false,true,false,,,,,,,,,false,
+आप केजीएमयू के मुख्य हेल्पडेस्क नंबर **0522-2258880** या **0522-3539333** पर भी कॉल करके आज की ओपीडी ड्यूटी के बारे में जानकारी प्राप्त कर सकते हैं।",2026-12-15T02:50:30.416Z,true,2026-12-15T02:43:45.266Z,hi,1,general,factual,direct_answer,,moderate,true,session_23575,false,39,7,351,54,2,8,Tuesday,false,true,false,,,,,,,,,false,
 qa_f7f92671159f46298b5ab91fb15ef505,,Appointment,"To book an OPD appointment at King George's Medical University (KGMU), online registration is mandatory. You can use any of the following methods:
 
 1. **Online (ORS Portal):** Visit [ors.gov.in](https://ors.gov.in), select Uttar Pradesh, choose KGMU, select the department and date, fill in your patient details, pay the ₹50 OPD slip fee, and download your appointment slip.
@@ -300114,4 +300262,4 @@ qa_fe22606ef4494a11b6ced9083c9607b9,,क्या बेड खाली है,
 - **क्वीन मेरी अस्पताल (Queen Mary's Hospital) प्रो कार्यालय:** 7839552570
 - **सामान्य पूछताछ हेल्पलाइन:** 0522-2258880 या 0522-3539333
 
-*नोट: मैं चिकित्सा सलाह या व्यक्तिगत स्वास्थ्य रिकॉर्ड से जुड़ी जानकारी प्रदान नहीं कर सकता। किसी भी चिकित्सीय सहायता के लिए कृपया KGMU OPD या डॉक्टर से संपर्क करें।*",2026-12-15T04:49:06.227Z,true,2026-12-15T04:48:33.143Z,hi,1,general,factual,direct_answer,,simple,true,session_23546,true,16,4,643,95,4,10,Tuesday,false,false,true,,,,,,,,,false,
+*नोट: मैं चिकित्सा सलाह या व्यक्तिगत स्वास्थ्य रिकॉर्ड से जुड़ी जानकारी प्रदान नहीं कर सकता। किसी भी चिकित्सीय सहायता के लिए कृपया KGMU OPD या डॉक्टर से संपर्क करें।*",2026-12-15T04:49:06.227Z,true,2026-12-15T04:48:33.143Z,hi,1,general,factual,direct_answer,,simple,true,session_23553,true,16,4,643,95,4,10,Tuesday,false,false,true,,,,,,,,,false,
