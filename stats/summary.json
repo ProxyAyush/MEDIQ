@@ -1,27 +1,27 @@
 {
-  "totalEntries": 37309,
+  "totalEntries": 37318,
   "dateRange": {
     "start": "2025-04-01",
     "end": "2026-12-16"
   },
   "totalDays": 497,
-  "totalSessions": 23600,
-  "dailyAverage": 75.07,
+  "totalSessions": 23607,
+  "dailyAverage": 75.09,
   "botAnswerRate": 98.01,
   "languageDistribution": {
-    "en": 35702,
+    "en": 35711,
     "hi": 1058,
     "hi-en": 549
   },
   "categoryDistribution": {
-    "general": 13866,
+    "general": 13867,
     "admissions": 4051,
-    "appointment": 3594,
+    "appointment": 3599,
     "courses": 2916,
-    "opd": 2805,
-    "departments": 2621,
+    "opd": 2806,
+    "departments": 2622,
     "exams": 2303,
-    "career": 1953,
+    "career": 1954,
     "contact": 1081,
     "fees": 921,
     "faculty": 746,
@@ -30,8 +30,8 @@
     "research": 22
   },
   "questionTypeDistribution": {
-    "factual": 27592,
-    "procedural": 3652,
+    "factual": 27600,
+    "procedural": 3653,
     "temporal": 2765,
     "yes_no": 2373,
     "entity": 535,
@@ -39,18 +39,18 @@
   },
   "responseTypeDistribution": {
     "direct_answer": 15493,
-    "referral": 12687,
-    "safety_redirect": 6450,
+    "referral": 12693,
+    "safety_redirect": 6453,
     "unable_to_answer": 2679
   },
   "queryComplexityDistribution": {
-    "moderate": 20740,
-    "simple": 12538,
-    "complex": 4031
+    "moderate": 20745,
+    "simple": 12541,
+    "complex": 4032
   },
   "departmentMentions": {
     "Nursing": 2555,
-    "Cardiology": 639,
+    "Cardiology": 641,
     "Radiology": 615,
     "Pharmacology": 552,
     "Surgery": 419,
@@ -65,18 +65,18 @@
     "Oncology": 115,
     "Pulmonology": 112,
     "Ophthalmology": 107,
-    "Obstetrics & Gynecology": 91,
+    "Obstetrics & Gynecology": 92,
     "Microbiology": 68,
     "Rheumatology": 64,
     "Community Medicine": 19,
     "Physiology": 18,
-    "Biochemistry": 17,
+    "Biochemistry": 18,
     "Medicine": 16,
     "Forensic Medicine": 15,
     "Anatomy": 14
   },
   "hourlyDistributionIST": {
-    "0": 1043,
+    "0": 1044,
     "1": 637,
     "2": 360,
     "3": 206,
@@ -95,24 +95,24 @@
     "16": 2215,
     "17": 1985,
     "18": 2079,
-    "19": 2057,
-    "20": 1882,
-    "21": 1826,
-    "22": 1832,
+    "19": 2059,
+    "20": 1884,
+    "21": 1828,
+    "22": 1834,
     "23": 1446
   },
   "dailyDistribution": {
     "Tuesday": 5669,
     "Thursday": 5308,
     "Monday": 5903,
-    "Wednesday": 5299,
+    "Wednesday": 5308,
     "Sunday": 5065,
     "Saturday": 5092,
     "Friday": 4973
   },
   "aiEnrichment": {
     "totalEnriched": 36575,
-    "coveragePercent": 98.03,
+    "coveragePercent": 98.01,
     "languageDistribution": {
       "en": 19174,
       "hi-Latn": 7642,
@@ -183,5 +183,5 @@
       "prospective_student": 2
     }
   },
-  "lastUpdated": "2026-12-16T14:05:13.682Z"
+  "lastUpdated": "2026-12-16T22:29:10.730Z"
 }
