@@ -156,7 +156,7 @@
     {
       "id": "qa_1763098802228_1si3wv1q",
       "question": "i need the contact person for call centre",
-      "answer": "I do not have access to the specific contact person for the call center, but you can contact the call center at 0522-2258880 or 0522-3539333.\n",
+      "answer": "I do not have access to the specific contact person for the call center, but you can contact the call center at [number] or [number].\n",
       "timestamp": "2025-11-14T05:40:01.000Z",
       "consent": true,
       "consentTimestamp": "2025-11-14T05:40:01.000Z",
@@ -172,7 +172,7 @@
       "is_followup": false,
       "question_length_chars": 41,
       "question_length_words": 8,
-      "answer_length_chars": 142,
+      "answer_length_chars": 134,
       "answer_length_words": 25,
       "hour_utc": 5,
       "hour_ist": 11,

@@ -232,7 +232,7 @@
     {
       "id": "qa_1749016973995_810v1vu2",
       "question": "appointment kaise lein",
-      "answer": "You can book appointments in the following ways:\n\n*   **Online:** Visit [www.ors.gov.in](http://www.ors.gov.in/)\n*   **By Phone:** Call 0522-2258880 or 0522-3539333.\n*   **By SMS:** Send \"APPOINTMENT <NAME>\" to 8887019134.\n\n",
+      "answer": "You can book appointments in the following ways:\n\n*   **Online:** Visit [www.ors.gov.in](http://www.ors.gov.in/)\n*   **By Phone:** Call [number] or [number].\n*   **By SMS:** Send \"APPOINTMENT <NAME>\" to [number].\n\n",
       "timestamp": "2025-06-04T06:02:54.000Z",
       "consent": true,
       "consentTimestamp": "2025-06-04T06:02:54.000Z",
@@ -248,7 +248,7 @@
       "is_followup": false,
       "question_length_chars": 22,
       "question_length_words": 3,
-      "answer_length_chars": 224,
+      "answer_length_chars": 214,
       "answer_length_words": 27,
       "hour_utc": 6,
       "hour_ist": 11,
