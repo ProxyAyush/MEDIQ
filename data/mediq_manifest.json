@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "format": "mediq-sharded-json",
-  "lastUpdated": "2026-12-22T09:55:32.837Z",
+  "lastUpdated": "2026-12-22T20:41:02.553Z",
   "maxShardBytes": 50331648,
-  "totalEntries": 37604,
+  "totalEntries": 37688,
   "totalDates": 503,
   "shards": [
     {
@@ -14,9 +14,9 @@
     },
     {
       "filename": "mediq_part002.json",
-      "bytes": 40122541,
-      "entries": 17114,
-      "sha256": "1ac2a3c316801964364b5446574d47e49cb667128f3cb1de4db0d67b67ec4fc7"
+      "bytes": 40297337,
+      "entries": 17198,
+      "sha256": "0f124ad6a4387529b523862c38ecac03dbf47f09e1756894873552223a0c319a"
     }
   ]
 }
