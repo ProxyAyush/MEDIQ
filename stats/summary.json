@@ -1,59 +1,59 @@
 {
-  "totalEntries": 37836,
+  "totalEntries": 37886,
   "dateRange": {
     "start": "2025-04-01",
     "end": "2026-12-24"
   },
   "totalDays": 505,
-  "totalSessions": 23866,
-  "dailyAverage": 74.92,
+  "totalSessions": 23888,
+  "dailyAverage": 75.02,
   "botAnswerRate": 98.03,
   "languageDistribution": {
-    "en": 36173,
+    "en": 36223,
     "hi": 1091,
     "hi-en": 572
   },
   "categoryDistribution": {
-    "general": 14034,
-    "admissions": 4046,
-    "appointment": 3659,
-    "courses": 2932,
-    "opd": 2872,
-    "departments": 2650,
-    "exams": 2312,
-    "career": 1982,
-    "contact": 1193,
-    "fees": 933,
-    "faculty": 764,
+    "general": 14053,
+    "admissions": 4053,
+    "appointment": 3662,
+    "courses": 2938,
+    "opd": 2874,
+    "departments": 2653,
+    "exams": 2315,
+    "career": 1984,
+    "contact": 1194,
+    "fees": 936,
+    "faculty": 765,
     "campus": 245,
     "emergency": 192,
     "research": 22
   },
   "questionTypeDistribution": {
-    "factual": 28010,
-    "procedural": 3684,
-    "temporal": 2789,
-    "yes_no": 2403,
+    "factual": 28042,
+    "procedural": 3688,
+    "temporal": 2796,
+    "yes_no": 2407,
     "entity": 546,
-    "navigational": 404
+    "navigational": 407
   },
   "responseTypeDistribution": {
-    "direct_answer": 15782,
-    "referral": 12879,
-    "safety_redirect": 6500,
+    "direct_answer": 15810,
+    "referral": 12900,
+    "safety_redirect": 6501,
     "unable_to_answer": 2675
   },
   "queryComplexityDistribution": {
-    "moderate": 21028,
-    "simple": 12722,
-    "complex": 4086
+    "moderate": 21051,
+    "simple": 12740,
+    "complex": 4095
   },
   "departmentMentions": {
-    "Nursing": 2566,
+    "Nursing": 2571,
     "Cardiology": 642,
     "Radiology": 621,
     "Pharmacology": 553,
-    "Surgery": 426,
+    "Surgery": 427,
     "Neurology": 320,
     "Dermatology": 297,
     "Orthopedics": 233,
@@ -72,12 +72,12 @@
     "Biochemistry": 19,
     "Physiology": 18,
     "Medicine": 16,
-    "Anatomy": 14,
+    "Anatomy": 15,
     "Forensic Medicine": 14
   },
   "hourlyDistributionIST": {
-    "0": 1062,
-    "1": 641,
+    "0": 1064,
+    "1": 642,
     "2": 364,
     "3": 218,
     "4": 239,
@@ -91,19 +91,19 @@
     "12": 2303,
     "13": 2381,
     "14": 2221,
-    "15": 2424,
-    "16": 2236,
-    "17": 2008,
-    "18": 2108,
-    "19": 2093,
-    "20": 1931,
-    "21": 1849,
-    "22": 1857,
-    "23": 1464
+    "15": 2428,
+    "16": 2241,
+    "17": 2022,
+    "18": 2115,
+    "19": 2096,
+    "20": 1935,
+    "21": 1853,
+    "22": 1861,
+    "23": 1466
   },
   "dailyDistribution": {
     "Tuesday": 5783,
-    "Thursday": 5422,
+    "Thursday": 5472,
     "Monday": 5951,
     "Wednesday": 5376,
     "Sunday": 5143,
@@ -112,7 +112,7 @@
   },
   "aiEnrichment": {
     "totalEnriched": 37365,
-    "coveragePercent": 98.76,
+    "coveragePercent": 98.62,
     "languageDistribution": {
       "en": 19539,
       "hi-Latn": 7868,
@@ -183,5 +183,5 @@
       "prospective_student": 2
     }
   },
-  "lastUpdated": "2026-12-24T09:57:07.479Z"
+  "lastUpdated": "2026-12-24T20:24:56.436Z"
 }
