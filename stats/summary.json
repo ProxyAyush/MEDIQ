@@ -1,71 +1,71 @@
 {
-  "totalEntries": 38389,
+  "totalEntries": 38433,
   "dateRange": {
     "start": "2025-04-01",
     "end": "2026-12-29"
   },
   "totalDays": 510,
-  "totalSessions": 24155,
-  "dailyAverage": 75.27,
+  "totalSessions": 24179,
+  "dailyAverage": 75.36,
   "botAnswerRate": 98.06,
   "languageDistribution": {
-    "en": 36701,
-    "hi": 1107,
+    "en": 36744,
+    "hi": 1108,
     "hi-en": 581
   },
   "categoryDistribution": {
-    "general": 14284,
+    "general": 14304,
     "admissions": 4066,
-    "appointment": 3718,
-    "courses": 2959,
-    "opd": 2928,
-    "departments": 2694,
-    "exams": 2327,
-    "career": 2002,
+    "appointment": 3727,
+    "courses": 2960,
+    "opd": 2932,
+    "departments": 2700,
+    "exams": 2328,
+    "career": 2003,
     "contact": 1216,
     "fees": 947,
-    "faculty": 777,
+    "faculty": 779,
     "campus": 248,
     "emergency": 201,
     "research": 22
   },
   "questionTypeDistribution": {
-    "factual": 28442,
-    "procedural": 3731,
-    "temporal": 2811,
-    "yes_no": 2438,
-    "entity": 553,
-    "navigational": 414
+    "factual": 28477,
+    "procedural": 3735,
+    "temporal": 2812,
+    "yes_no": 2439,
+    "entity": 555,
+    "navigational": 415
   },
   "responseTypeDistribution": {
-    "direct_answer": 16050,
-    "referral": 13088,
-    "safety_redirect": 6576,
+    "direct_answer": 16065,
+    "referral": 13108,
+    "safety_redirect": 6585,
     "unable_to_answer": 2675
   },
   "queryComplexityDistribution": {
-    "moderate": 21338,
-    "simple": 12901,
-    "complex": 4150
+    "moderate": 21355,
+    "simple": 12927,
+    "complex": 4151
   },
   "departmentMentions": {
-    "Nursing": 2583,
-    "Cardiology": 655,
+    "Nursing": 2585,
+    "Cardiology": 661,
     "Radiology": 631,
     "Pharmacology": 556,
     "Surgery": 434,
     "Neurology": 325,
-    "Dermatology": 301,
+    "Dermatology": 302,
     "Orthopedics": 237,
-    "ENT": 222,
+    "ENT": 223,
     "Urology": 190,
-    "Pediatrics": 172,
-    "Psychiatry": 139,
-    "Pathology": 123,
+    "Pediatrics": 173,
+    "Psychiatry": 141,
+    "Pathology": 125,
     "Oncology": 122,
-    "Pulmonology": 113,
+    "Pulmonology": 114,
     "Ophthalmology": 109,
-    "Obstetrics & Gynecology": 96,
+    "Obstetrics & Gynecology": 99,
     "Microbiology": 68,
     "Rheumatology": 67,
     "Community Medicine": 21,
@@ -76,7 +76,7 @@
     "Forensic Medicine": 14
   },
   "hourlyDistributionIST": {
-    "0": 1077,
+    "0": 1078,
     "1": 660,
     "2": 368,
     "3": 220,
@@ -92,17 +92,17 @@
     "13": 2421,
     "14": 2268,
     "15": 2449,
-    "16": 2265,
-    "17": 2032,
-    "18": 2141,
-    "19": 2118,
-    "20": 1955,
-    "21": 1875,
-    "22": 1887,
-    "23": 1482
+    "16": 2268,
+    "17": 2039,
+    "18": 2144,
+    "19": 2125,
+    "20": 1961,
+    "21": 1880,
+    "22": 1894,
+    "23": 1487
   },
   "dailyDistribution": {
-    "Tuesday": 5857,
+    "Tuesday": 5901,
     "Thursday": 5472,
     "Monday": 6064,
     "Wednesday": 5376,
@@ -112,7 +112,7 @@
   },
   "aiEnrichment": {
     "totalEnriched": 37985,
-    "coveragePercent": 98.95,
+    "coveragePercent": 98.83,
     "languageDistribution": {
       "en": 19810,
       "hi-Latn": 8049,
@@ -183,5 +183,5 @@
       "prospective_student": 2
     }
   },
-  "lastUpdated": "2026-12-29T10:31:46.919Z"
+  "lastUpdated": "2026-12-29T21:42:29.312Z"
 }
