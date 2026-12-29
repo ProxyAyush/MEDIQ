@@ -1,28 +1,28 @@
 {
-  "totalEntries": 38268,
+  "totalEntries": 38315,
   "dateRange": {
     "start": "2025-04-01",
     "end": "2026-12-28"
   },
   "totalDays": 509,
-  "totalSessions": 24100,
-  "dailyAverage": 75.18,
-  "botAnswerRate": 98.05,
+  "totalSessions": 24124,
+  "dailyAverage": 75.28,
+  "botAnswerRate": 98.06,
   "languageDistribution": {
-    "en": 36585,
-    "hi": 1104,
-    "hi-en": 579
+    "en": 36630,
+    "hi": 1105,
+    "hi-en": 580
   },
   "categoryDistribution": {
-    "general": 14231,
+    "general": 14253,
     "admissions": 4063,
-    "appointment": 3704,
-    "courses": 2955,
-    "opd": 2917,
-    "departments": 2679,
+    "appointment": 3708,
+    "courses": 2957,
+    "opd": 2923,
+    "departments": 2685,
     "exams": 2325,
-    "career": 1996,
-    "contact": 1208,
+    "career": 2001,
+    "contact": 1210,
     "fees": 946,
     "faculty": 774,
     "campus": 248,
@@ -30,39 +30,39 @@
     "research": 22
   },
   "questionTypeDistribution": {
-    "factual": 28346,
-    "procedural": 3722,
+    "factual": 28383,
+    "procedural": 3725,
     "temporal": 2809,
-    "yes_no": 2430,
-    "entity": 550,
-    "navigational": 411
+    "yes_no": 2434,
+    "entity": 551,
+    "navigational": 413
   },
   "responseTypeDistribution": {
-    "direct_answer": 15992,
-    "referral": 13042,
-    "safety_redirect": 6559,
+    "direct_answer": 16010,
+    "referral": 13063,
+    "safety_redirect": 6567,
     "unable_to_answer": 2675
   },
   "queryComplexityDistribution": {
-    "moderate": 21266,
-    "simple": 12864,
-    "complex": 4138
+    "moderate": 21295,
+    "simple": 12878,
+    "complex": 4142
   },
   "departmentMentions": {
-    "Nursing": 2581,
-    "Cardiology": 650,
+    "Nursing": 2583,
+    "Cardiology": 651,
     "Radiology": 630,
     "Pharmacology": 556,
     "Surgery": 432,
     "Neurology": 325,
     "Dermatology": 301,
     "Orthopedics": 237,
-    "ENT": 218,
+    "ENT": 222,
     "Urology": 189,
     "Pediatrics": 172,
     "Psychiatry": 138,
+    "Pathology": 123,
     "Oncology": 122,
-    "Pathology": 122,
     "Pulmonology": 113,
     "Ophthalmology": 109,
     "Obstetrics & Gynecology": 96,
@@ -76,8 +76,8 @@
     "Forensic Medicine": 14
   },
   "hourlyDistributionIST": {
-    "0": 1072,
-    "1": 657,
+    "0": 1077,
+    "1": 660,
     "2": 368,
     "3": 220,
     "4": 243,
@@ -92,43 +92,43 @@
     "13": 2403,
     "14": 2258,
     "15": 2447,
-    "16": 2262,
-    "17": 2030,
-    "18": 2134,
-    "19": 2107,
-    "20": 1952,
-    "21": 1868,
-    "22": 1882,
-    "23": 1481
+    "16": 2265,
+    "17": 2032,
+    "18": 2141,
+    "19": 2118,
+    "20": 1955,
+    "21": 1875,
+    "22": 1887,
+    "23": 1482
   },
   "dailyDistribution": {
     "Tuesday": 5783,
     "Thursday": 5472,
-    "Monday": 6017,
+    "Monday": 6064,
     "Wednesday": 5376,
     "Sunday": 5245,
     "Saturday": 5250,
     "Friday": 5125
   },
   "aiEnrichment": {
-    "totalEnriched": 37872,
-    "coveragePercent": 98.97,
+    "totalEnriched": 37970,
+    "coveragePercent": 99.1,
     "languageDistribution": {
-      "en": 19759,
-      "hi-Latn": 8016,
-      "hi-Latn-en": 4958,
-      "hi": 3888,
-      "hi-en": 1241,
+      "en": 19804,
+      "hi-Latn": 8042,
+      "hi-Latn-en": 4968,
+      "hi": 3897,
+      "hi-en": 1249,
       "en-hi-Latn": 5,
       "en-hi": 4,
       "off_topic": 1
     },
     "intentDistribution": {
-      "information_seeking": 30223,
-      "scheduling": 4766,
+      "information_seeking": 30302,
+      "scheduling": 4780,
       "complaint": 1013,
-      "navigation": 1000,
-      "off_topic": 468,
+      "navigation": 1001,
+      "off_topic": 472,
       "greeting": 281,
       "feedback": 91,
       "emergency": 13,
@@ -139,15 +139,15 @@
       "job_search": 1
     },
     "medicalRelevanceDistribution": {
-      "high": 16559,
-      "medium": 11149,
-      "low": 8381,
-      "none": 1783
+      "high": 16627,
+      "medium": 11162,
+      "low": 8391,
+      "none": 1790
     },
     "sentimentDistribution": {
-      "neutral": 35774,
-      "frustrated": 1105,
-      "negative": 472,
+      "neutral": 35869,
+      "frustrated": 1107,
+      "negative": 473,
       "positive": 467,
       "concerned": 26,
       "inquiry": 13,
@@ -162,19 +162,19 @@
       "information_seeking": 1
     },
     "answerQualityDistribution": {
-      "adequate": 14539,
-      "partial": 9860,
-      "comprehensive": 7699,
-      "deflected": 5756,
+      "adequate": 14560,
+      "partial": 9897,
+      "comprehensive": 7715,
+      "deflected": 5780,
       "incorrect": 18
     },
     "userTypeDistribution": {
-      "patient": 15767,
-      "student": 13207,
-      "unknown": 4816,
-      "visitor": 1923,
-      "staff": 1823,
-      "faculty": 273,
+      "patient": 15844,
+      "student": 13219,
+      "unknown": 4818,
+      "visitor": 1928,
+      "staff": 1824,
+      "faculty": 274,
       "applicant": 34,
       "job_seeker": 12,
       "parent": 8,
@@ -183,5 +183,5 @@
       "prospective_student": 2
     }
   },
-  "lastUpdated": "2026-12-28T10:57:50.344Z"
+  "lastUpdated": "2026-12-29T00:27:42.632Z"
 }
